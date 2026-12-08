@@ -1,17 +1,17 @@
 {
-  "latestMonth": "2026-10",
-  "latestRocMonth": "11510",
-  "previousMonth": "2026-09",
-  "generatedAt": "2026-12-07T00:44:26.025Z",
+  "latestMonth": "2026-11",
+  "latestRocMonth": "11511",
+  "previousMonth": "2026-10",
+  "generatedAt": "2026-12-08T06:18:07.834Z",
   "stale": false,
   "totals": {
-    "population": 23204000,
-    "male": 11403512,
-    "female": 11800488,
+    "population": 23197511,
+    "male": 11398875,
+    "female": 11798636,
     "birth": 8035,
     "death": 17393,
     "naturalChange": -9358,
-    "monthlyChange": -9251
+    "monthlyChange": -6489
   },
   "trend": [
     {
@@ -2776,3384 +2776,3384 @@
   "pyramid": [
     {
       "age": "0–4歲",
-      "male": 327051,
-      "female": 305154
+      "male": 323886,
+      "female": 302244
     },
     {
       "age": "5–9歲",
-      "male": 461763,
-      "female": 431016
+      "male": 459922,
+      "female": 429138
     },
     {
       "age": "10–14歲",
-      "male": 554088,
-      "female": 516180
+      "male": 554015,
+      "female": 516341
     },
     {
       "age": "15–19歲",
-      "male": 502535,
-      "female": 463162
+      "male": 502608,
+      "female": 463181
     },
     {
       "age": "20–24歲",
-      "male": 577760,
-      "female": 529496
+      "male": 576175,
+      "female": 527966
     },
     {
       "age": "25–29歲",
-      "male": 746559,
-      "female": 692340
+      "male": 742535,
+      "female": 688767
     },
     {
       "age": "30–34歲",
-      "male": 824341,
-      "female": 773237
+      "male": 824344,
+      "female": 773207
     },
     {
       "age": "35–39歲",
-      "male": 815792,
-      "female": 774329
+      "male": 818101,
+      "female": 775833
     },
     {
       "age": "40–44歲",
-      "male": 892501,
-      "female": 906610
+      "male": 887197,
+      "female": 900833
     },
     {
       "age": "45–49歲",
-      "male": 978403,
-      "female": 1020500
+      "male": 976753,
+      "female": 1018956
     },
     {
       "age": "50–54歲",
-      "male": 858240,
-      "female": 912656
+      "male": 861964,
+      "female": 916667
     },
     {
       "age": "55–59歲",
-      "male": 850679,
-      "female": 905228
+      "male": 849090,
+      "female": 903491
     },
     {
       "age": "60–64歲",
-      "male": 845243,
-      "female": 915428
+      "male": 845493,
+      "female": 916206
     },
     {
       "age": "65–69歲",
-      "male": 759983,
-      "female": 849984
+      "male": 762079,
+      "female": 852367
     },
     {
       "age": "70–74歲",
-      "male": 633886,
-      "female": 740453
+      "male": 634278,
+      "female": 740796
     },
     {
       "age": "75–79歲",
-      "male": 400872,
-      "female": 495553
+      "male": 404908,
+      "female": 500683
     },
     {
       "age": "80–84歲",
-      "male": 194171,
-      "female": 269305
+      "male": 194707,
+      "female": 269927
     },
     {
       "age": "85–89歲",
-      "male": 118150,
-      "female": 191551
+      "male": 118929,
+      "female": 192711
     },
     {
       "age": "90–94歲",
-      "male": 44822,
-      "female": 82491
+      "male": 45119,
+      "female": 83143
     },
     {
       "age": "95–99歲",
-      "male": 14176,
-      "female": 22448
+      "male": 14258,
+      "female": 22756
     },
     {
       "age": "100歲以上",
-      "male": 2497,
-      "female": 3367
+      "male": 2514,
+      "female": 3423
     }
   ],
   "topIncrease": [
     {
-      "name": "桃園市龜山區",
-      "county": "桃園市",
-      "current": 190727,
-      "previous": 190506,
-      "change": 221,
-      "rate": 0.11600684492876864
-    },
-    {
       "name": "臺中市北屯區",
       "county": "臺中市",
-      "current": 319237,
-      "previous": 319081,
-      "change": 156,
-      "rate": 0.04889040713799944
+      "current": 319533,
+      "previous": 319237,
+      "change": 296,
+      "rate": 0.09272108182948718
     },
     {
-      "name": "新竹市北區",
-      "county": "新竹市",
-      "current": 154372,
-      "previous": 154244,
-      "change": 128,
-      "rate": 0.08298539975623039
+      "name": "桃園市龜山區",
+      "county": "桃園市",
+      "current": 190886,
+      "previous": 190727,
+      "change": 159,
+      "rate": 0.08336522883493161
     },
     {
-      "name": "新竹市香山區",
-      "county": "新竹市",
-      "current": 79912,
-      "previous": 79805,
-      "change": 107,
-      "rate": 0.13407681222981016
+      "name": "新北市淡水區",
+      "county": "新北市",
+      "current": 210398,
+      "previous": 210240,
+      "change": 158,
+      "rate": 0.07515220700152207
     },
     {
-      "name": "臺中市梧棲區",
+      "name": "臺中市烏日區",
       "county": "臺中市",
-      "current": 68006,
-      "previous": 67903,
-      "change": 103,
-      "rate": 0.15168696522981312
+      "current": 82563,
+      "previous": 82431,
+      "change": 132,
+      "rate": 0.16013393019616406
     },
     {
-      "name": "臺中市太平區",
+      "name": "臺中市南屯區",
       "county": "臺中市",
-      "current": 201865,
-      "previous": 201762,
-      "change": 103,
-      "rate": 0.0510502473211011
+      "current": 186258,
+      "previous": 186127,
+      "change": 131,
+      "rate": 0.07038205096520117
     },
     {
-      "name": "高雄市仁武區",
-      "county": "高雄市",
-      "current": 100840,
-      "previous": 100748,
-      "change": 92,
-      "rate": 0.09131694921983563
+      "name": "臺中市西屯區",
+      "county": "臺中市",
+      "current": 238702,
+      "previous": 238590,
+      "change": 112,
+      "rate": 0.04694245358145773
+    },
+    {
+      "name": "新北市林口區",
+      "county": "新北市",
+      "current": 139655,
+      "previous": 139547,
+      "change": 108,
+      "rate": 0.07739327968354748
     },
     {
       "name": "桃園市觀音區",
       "county": "桃園市",
-      "current": 78458,
-      "previous": 78376,
-      "change": 82,
-      "rate": 0.1046238644483005
+      "current": 78565,
+      "previous": 78458,
+      "change": 107,
+      "rate": 0.136378699431543
     },
     {
-      "name": "新竹市東區",
-      "county": "新竹市",
-      "current": 221754,
-      "previous": 221682,
-      "change": 72,
-      "rate": 0.032478956342869514
-    },
-    {
-      "name": "嘉義市西區",
-      "county": "嘉義市",
-      "current": 145064,
-      "previous": 144999,
-      "change": 65,
-      "rate": 0.044827895364795624
-    }
-  ],
-  "topDecrease": [
-    {
-      "name": "彰化縣彰化市",
-      "county": "彰化縣",
-      "current": 218183,
-      "previous": 218437,
-      "change": -254,
-      "rate": -0.11628066673686234
-    },
-    {
-      "name": "新北市板橋區",
-      "county": "新北市",
-      "current": 547123,
-      "previous": 547349,
-      "change": -226,
-      "rate": -0.04128992653681655
-    },
-    {
-      "name": "新北市中和區",
-      "county": "新北市",
-      "current": 401744,
-      "previous": 401952,
-      "change": -208,
-      "rate": -0.05174747233500517
-    },
-    {
-      "name": "新北市新莊區",
-      "county": "新北市",
-      "current": 419590,
-      "previous": 419779,
-      "change": -189,
-      "rate": -0.04502369103742684
-    },
-    {
-      "name": "高雄市三民區",
-      "county": "高雄市",
-      "current": 327031,
-      "previous": 327213,
-      "change": -182,
-      "rate": -0.055621261991424545
-    },
-    {
-      "name": "臺北市士林區",
-      "county": "臺北市",
-      "current": 255401,
-      "previous": 255580,
-      "change": -179,
-      "rate": -0.07003677909069567
-    },
-    {
-      "name": "屏東縣屏東市",
-      "county": "屏東縣",
-      "current": 189937,
-      "previous": 190101,
-      "change": -164,
-      "rate": -0.0862699301950016
-    },
-    {
-      "name": "高雄市苓雅區",
-      "county": "高雄市",
-      "current": 159603,
-      "previous": 159758,
-      "change": -155,
-      "rate": -0.09702174538990223
-    },
-    {
-      "name": "新北市樹林區",
-      "county": "新北市",
-      "current": 175969,
-      "previous": 176123,
-      "change": -154,
-      "rate": -0.0874388921378809
-    },
-    {
-      "name": "高雄市鳳山區",
-      "county": "高雄市",
-      "current": 351435,
-      "previous": 351581,
-      "change": -146,
-      "rate": -0.04152670366146066
-    }
-  ],
-  "topRateIncrease": [
-    {
-      "name": "澎湖縣七美鄉",
-      "county": "澎湖縣",
-      "current": 4017,
-      "previous": 4001,
-      "change": 16,
-      "rate": 0.3999000249937516
-    },
-    {
-      "name": "桃園市復興區",
+      "name": "桃園市大園區",
       "county": "桃園市",
-      "current": 13272,
-      "previous": 13246,
-      "change": 26,
-      "rate": 0.19628567114600634
-    },
-    {
-      "name": "花蓮縣萬榮鄉",
-      "county": "花蓮縣",
-      "current": 6099,
-      "previous": 6088,
-      "change": 11,
-      "rate": 0.18068331143232588
-    },
-    {
-      "name": "臺東縣蘭嶼鄉",
-      "county": "臺東縣",
-      "current": 5189,
-      "previous": 5180,
-      "change": 9,
-      "rate": 0.17374517374517373
-    },
-    {
-      "name": "花蓮縣秀林鄉",
-      "county": "花蓮縣",
-      "current": 17329,
-      "previous": 17299,
-      "change": 30,
-      "rate": 0.17342042892652754
-    },
-    {
-      "name": "臺東縣金峰鄉",
-      "county": "臺東縣",
-      "current": 3690,
-      "previous": 3684,
-      "change": 6,
-      "rate": 0.16286644951140067
-    },
-    {
-      "name": "高雄市茂林區",
-      "county": "高雄市",
-      "current": 1908,
-      "previous": 1905,
-      "change": 3,
-      "rate": 0.15748031496062992
+      "current": 91898,
+      "previous": 91804,
+      "change": 94,
+      "rate": 0.10239205263387215
     },
     {
       "name": "臺中市梧棲區",
       "county": "臺中市",
-      "current": 68006,
-      "previous": 67903,
-      "change": 103,
-      "rate": 0.15168696522981312
+      "current": 68100,
+      "previous": 68006,
+      "change": 94,
+      "rate": 0.13822309796194454
+    }
+  ],
+  "topDecrease": [
+    {
+      "name": "新北市板橋區",
+      "county": "新北市",
+      "current": 546873,
+      "previous": 547123,
+      "change": -250,
+      "rate": -0.045693564335624715
     },
     {
-      "name": "澎湖縣望安鄉",
-      "county": "澎湖縣",
-      "current": 5395,
-      "previous": 5387,
-      "change": 8,
-      "rate": 0.1485056617783553
+      "name": "新北市中和區",
+      "county": "新北市",
+      "current": 401542,
+      "previous": 401744,
+      "change": -202,
+      "rate": -0.05028077581743597
     },
     {
-      "name": "臺東縣延平鄉",
+      "name": "新北市新店區",
+      "county": "新北市",
+      "current": 305103,
+      "previous": 305290,
+      "change": -187,
+      "rate": -0.0612532346293688
+    },
+    {
+      "name": "臺北市信義區",
+      "county": "臺北市",
+      "current": 198982,
+      "previous": 199142,
+      "change": -160,
+      "rate": -0.08034467867150073
+    },
+    {
+      "name": "高雄市前鎮區",
+      "county": "高雄市",
+      "current": 174925,
+      "previous": 175064,
+      "change": -139,
+      "rate": -0.07939953388475071
+    },
+    {
+      "name": "新北市永和區",
+      "county": "新北市",
+      "current": 209415,
+      "previous": 209546,
+      "change": -131,
+      "rate": -0.06251610624874729
+    },
+    {
+      "name": "高雄市三民區",
+      "county": "高雄市",
+      "current": 326903,
+      "previous": 327031,
+      "change": -128,
+      "rate": -0.03914002036504184
+    },
+    {
+      "name": "高雄市苓雅區",
+      "county": "高雄市",
+      "current": 159487,
+      "previous": 159603,
+      "change": -116,
+      "rate": -0.07268033808888304
+    },
+    {
+      "name": "新北市蘆洲區",
+      "county": "新北市",
+      "current": 194877,
+      "previous": 194992,
+      "change": -115,
+      "rate": -0.05897677853450398
+    },
+    {
+      "name": "屏東縣屏東市",
+      "county": "屏東縣",
+      "current": 189823,
+      "previous": 189937,
+      "change": -114,
+      "rate": -0.060019901335706054
+    }
+  ],
+  "topRateIncrease": [
+    {
+      "name": "臺東縣蘭嶼鄉",
       "county": "臺東縣",
-      "current": 3622,
-      "previous": 3617,
+      "current": 5204,
+      "previous": 5189,
+      "change": 15,
+      "rate": 0.28907303912121796
+    },
+    {
+      "name": "澎湖縣七美鄉",
+      "county": "澎湖縣",
+      "current": 4027,
+      "previous": 4017,
+      "change": 10,
+      "rate": 0.24894199651481203
+    },
+    {
+      "name": "澎湖縣西嶼鄉",
+      "county": "澎湖縣",
+      "current": 8107,
+      "previous": 8092,
+      "change": 15,
+      "rate": 0.18536826495304004
+    },
+    {
+      "name": "高雄市橋頭區",
+      "county": "高雄市",
+      "current": 43948,
+      "previous": 43870,
+      "change": 78,
+      "rate": 0.17779803966263963
+    },
+    {
+      "name": "臺中市烏日區",
+      "county": "臺中市",
+      "current": 82563,
+      "previous": 82431,
+      "change": 132,
+      "rate": 0.16013393019616406
+    },
+    {
+      "name": "臺中市梧棲區",
+      "county": "臺中市",
+      "current": 68100,
+      "previous": 68006,
+      "change": 94,
+      "rate": 0.13822309796194454
+    },
+    {
+      "name": "桃園市觀音區",
+      "county": "桃園市",
+      "current": 78565,
+      "previous": 78458,
+      "change": 107,
+      "rate": 0.136378699431543
+    },
+    {
+      "name": "臺東縣海端鄉",
+      "county": "臺東縣",
+      "current": 4306,
+      "previous": 4301,
       "change": 5,
-      "rate": 0.13823610727121927
+      "rate": 0.1162520344106022
+    },
+    {
+      "name": "新竹縣尖石鄉",
+      "county": "新竹縣",
+      "current": 9558,
+      "previous": 9547,
+      "change": 11,
+      "rate": 0.11521944066198805
+    },
+    {
+      "name": "花蓮縣萬榮鄉",
+      "county": "花蓮縣",
+      "current": 6106,
+      "previous": 6099,
+      "change": 7,
+      "rate": 0.1147729135923922
     }
   ],
   "topRateDecrease": [
     {
       "name": "南投縣集集鎮",
       "county": "南投縣",
-      "current": 10194,
-      "previous": 10290,
-      "change": -96,
-      "rate": -0.9329446064139941
+      "current": 10097,
+      "previous": 10194,
+      "change": -97,
+      "rate": -0.9515401216401804
     },
     {
-      "name": "金門縣烏坵鄉",
-      "county": "金門縣",
-      "current": 593,
-      "previous": 596,
-      "change": -3,
-      "rate": -0.5033557046979865
-    },
-    {
-      "name": "雲林縣林內鄉",
-      "county": "雲林縣",
-      "current": 16166,
-      "previous": 16230,
-      "change": -64,
-      "rate": -0.3943314849044978
-    },
-    {
-      "name": "臺南市龍崎區",
-      "county": "臺南市",
-      "current": 3148,
-      "previous": 3160,
-      "change": -12,
-      "rate": -0.37974683544303794
-    },
-    {
-      "name": "臺東縣長濱鄉",
-      "county": "臺東縣",
-      "current": 6366,
-      "previous": 6388,
-      "change": -22,
-      "rate": -0.34439574201628054
-    },
-    {
-      "name": "高雄市內門區",
+      "name": "高雄市茂林區",
       "county": "高雄市",
-      "current": 12415,
-      "previous": 12453,
-      "change": -38,
-      "rate": -0.3051473540512326
+      "current": 1893,
+      "previous": 1908,
+      "change": -15,
+      "rate": -0.7861635220125787
+    },
+    {
+      "name": "連江縣東引鄉",
+      "county": "連江縣",
+      "current": 1523,
+      "previous": 1530,
+      "change": -7,
+      "rate": -0.4575163398692811
+    },
+    {
+      "name": "苗栗縣獅潭鄉",
+      "county": "苗栗縣",
+      "current": 3883,
+      "previous": 3899,
+      "change": -16,
+      "rate": -0.4103616311874839
     },
     {
       "name": "新竹縣關西鎮",
       "county": "新竹縣",
-      "current": 26938,
-      "previous": 27018,
-      "change": -80,
-      "rate": -0.2960988970316086
+      "current": 26835,
+      "previous": 26938,
+      "change": -103,
+      "rate": -0.3823594921671987
     },
     {
-      "name": "苗栗縣大湖鄉",
-      "county": "苗栗縣",
-      "current": 12060,
-      "previous": 12094,
-      "change": -34,
-      "rate": -0.2811311394079709
+      "name": "嘉義縣大埔鄉",
+      "county": "嘉義縣",
+      "current": 4110,
+      "previous": 4125,
+      "change": -15,
+      "rate": -0.36363636363636365
+    },
+    {
+      "name": "臺中市中區",
+      "county": "臺中市",
+      "current": 17921,
+      "previous": 17982,
+      "change": -61,
+      "rate": -0.3392281170058948
+    },
+    {
+      "name": "高雄市甲仙區",
+      "county": "高雄市",
+      "current": 5172,
+      "previous": 5189,
+      "change": -17,
+      "rate": -0.32761611100404703
+    },
+    {
+      "name": "新北市平溪區",
+      "county": "新北市",
+      "current": 3845,
+      "previous": 3857,
+      "change": -12,
+      "rate": -0.311122634171636
     },
     {
       "name": "臺南市南化區",
       "county": "臺南市",
-      "current": 7464,
-      "previous": 7485,
-      "change": -21,
-      "rate": -0.280561122244489
-    },
-    {
-      "name": "花蓮縣豐濱鄉",
-      "county": "花蓮縣",
-      "current": 4047,
-      "previous": 4058,
-      "change": -11,
-      "rate": -0.2710694923607689
+      "current": 7441,
+      "previous": 7464,
+      "change": -23,
+      "rate": -0.30814576634512325
     }
   ],
   "townChanges": [
     {
       "name": "新北市板橋區",
       "county": "新北市",
-      "current": 547123,
-      "previous": 547349,
-      "change": -226,
-      "rate": -0.04128992653681655
+      "current": 546873,
+      "previous": 547123,
+      "change": -250,
+      "rate": -0.045693564335624715
     },
     {
       "name": "新北市三重區",
       "county": "新北市",
-      "current": 382337,
-      "previous": 382436,
-      "change": -99,
-      "rate": -0.02588668430796264
+      "current": 382340,
+      "previous": 382337,
+      "change": 3,
+      "rate": 0.0007846480984053336
     },
     {
       "name": "新北市中和區",
       "county": "新北市",
-      "current": 401744,
-      "previous": 401952,
-      "change": -208,
-      "rate": -0.05174747233500517
+      "current": 401542,
+      "previous": 401744,
+      "change": -202,
+      "rate": -0.05028077581743597
     },
     {
       "name": "新北市永和區",
       "county": "新北市",
-      "current": 209546,
-      "previous": 209679,
-      "change": -133,
-      "rate": -0.06343029106395967
+      "current": 209415,
+      "previous": 209546,
+      "change": -131,
+      "rate": -0.06251610624874729
     },
     {
       "name": "新北市新莊區",
       "county": "新北市",
-      "current": 419590,
-      "previous": 419779,
-      "change": -189,
-      "rate": -0.04502369103742684
+      "current": 419512,
+      "previous": 419590,
+      "change": -78,
+      "rate": -0.018589575538025215
     },
     {
       "name": "新北市新店區",
       "county": "新北市",
-      "current": 305290,
-      "previous": 305431,
-      "change": -141,
-      "rate": -0.04616427278174121
+      "current": 305103,
+      "previous": 305290,
+      "change": -187,
+      "rate": -0.0612532346293688
     },
     {
       "name": "新北市樹林區",
       "county": "新北市",
-      "current": 175969,
-      "previous": 176123,
-      "change": -154,
-      "rate": -0.0874388921378809
+      "current": 175932,
+      "previous": 175969,
+      "change": -37,
+      "rate": -0.02102643079178719
     },
     {
       "name": "新北市鶯歌區",
       "county": "新北市",
-      "current": 89462,
-      "previous": 89479,
-      "change": -17,
-      "rate": -0.018998871243532004
+      "current": 89423,
+      "previous": 89462,
+      "change": -39,
+      "rate": -0.043593928148264065
     },
     {
       "name": "新北市三峽區",
       "county": "新北市",
-      "current": 114993,
-      "previous": 115030,
-      "change": -37,
-      "rate": -0.03216552203772929
+      "current": 114913,
+      "previous": 114993,
+      "change": -80,
+      "rate": -0.06956945205360326
     },
     {
       "name": "新北市淡水區",
       "county": "新北市",
-      "current": 210240,
-      "previous": 210196,
-      "change": 44,
-      "rate": 0.020932843631658073
+      "current": 210398,
+      "previous": 210240,
+      "change": 158,
+      "rate": 0.07515220700152207
     },
     {
       "name": "新北市汐止區",
       "county": "新北市",
-      "current": 212148,
-      "previous": 212244,
-      "change": -96,
-      "rate": -0.045230960592525585
+      "current": 212090,
+      "previous": 212148,
+      "change": -58,
+      "rate": -0.027339404566623298
     },
     {
       "name": "新北市瑞芳區",
       "county": "新北市",
-      "current": 35051,
-      "previous": 35087,
-      "change": -36,
-      "rate": -0.10260210334311853
+      "current": 34998,
+      "previous": 35051,
+      "change": -53,
+      "rate": -0.1512082394225557
     },
     {
       "name": "新北市土城區",
       "county": "新北市",
-      "current": 242807,
-      "previous": 242819,
-      "change": -12,
-      "rate": -0.004941952647857046
+      "current": 242776,
+      "previous": 242807,
+      "change": -31,
+      "rate": -0.012767341962958235
     },
     {
       "name": "新北市蘆洲區",
       "county": "新北市",
-      "current": 194992,
-      "previous": 195133,
-      "change": -141,
-      "rate": -0.07225840836762619
+      "current": 194877,
+      "previous": 194992,
+      "change": -115,
+      "rate": -0.05897677853450398
     },
     {
       "name": "新北市五股區",
       "county": "新北市",
-      "current": 95226,
-      "previous": 95244,
-      "change": -18,
-      "rate": -0.018898828272647095
+      "current": 95174,
+      "previous": 95226,
+      "change": -52,
+      "rate": -0.05460693508075525
     },
     {
       "name": "新北市泰山區",
       "county": "新北市",
-      "current": 78396,
-      "previous": 78388,
-      "change": 8,
-      "rate": 0.010205643720977702
+      "current": 78369,
+      "previous": 78396,
+      "change": -27,
+      "rate": -0.034440532680238785
     },
     {
       "name": "新北市林口區",
       "county": "新北市",
-      "current": 139547,
-      "previous": 139499,
-      "change": 48,
-      "rate": 0.034408848808952036
+      "current": 139655,
+      "previous": 139547,
+      "change": 108,
+      "rate": 0.07739327968354748
     },
     {
       "name": "新北市深坑區",
       "county": "新北市",
-      "current": 23485,
-      "previous": 23495,
-      "change": -10,
-      "rate": -0.04256224728665674
+      "current": 23478,
+      "previous": 23485,
+      "change": -7,
+      "rate": -0.029806259314456036
     },
     {
       "name": "新北市石碇區",
       "county": "新北市",
-      "current": 6832,
-      "previous": 6830,
-      "change": 2,
-      "rate": 0.029282576866764276
+      "current": 6825,
+      "previous": 6832,
+      "change": -7,
+      "rate": -0.10245901639344263
     },
     {
       "name": "新北市坪林區",
       "county": "新北市",
-      "current": 6044,
-      "previous": 6046,
-      "change": -2,
-      "rate": -0.03307972213033411
+      "current": 6038,
+      "previous": 6044,
+      "change": -6,
+      "rate": -0.09927200529450694
     },
     {
       "name": "新北市三芝區",
       "county": "新北市",
-      "current": 21954,
-      "previous": 21957,
-      "change": -3,
-      "rate": -0.013663068725235688
+      "current": 21955,
+      "previous": 21954,
+      "change": 1,
+      "rate": 0.0045549785916006195
     },
     {
       "name": "新北市石門區",
       "county": "新北市",
-      "current": 9834,
-      "previous": 9845,
-      "change": -11,
-      "rate": -0.11173184357541899
+      "current": 9828,
+      "previous": 9834,
+      "change": -6,
+      "rate": -0.06101281269066504
     },
     {
       "name": "新北市八里區",
       "county": "新北市",
-      "current": 43538,
-      "previous": 43489,
-      "change": 49,
-      "rate": 0.11267216997401643
+      "current": 43576,
+      "previous": 43538,
+      "change": 38,
+      "rate": 0.08728007717396298
     },
     {
       "name": "新北市平溪區",
       "county": "新北市",
-      "current": 3857,
-      "previous": 3861,
-      "change": -4,
-      "rate": -0.1036001036001036
+      "current": 3845,
+      "previous": 3857,
+      "change": -12,
+      "rate": -0.311122634171636
     },
     {
       "name": "新北市雙溪區",
       "county": "新北市",
-      "current": 7328,
-      "previous": 7331,
-      "change": -3,
-      "rate": -0.04092211158095758
+      "current": 7323,
+      "previous": 7328,
+      "change": -5,
+      "rate": -0.06823144104803493
     },
     {
       "name": "新北市貢寮區",
       "county": "新北市",
-      "current": 10226,
-      "previous": 10240,
-      "change": -14,
-      "rate": -0.13671875
+      "current": 10195,
+      "previous": 10226,
+      "change": -31,
+      "rate": -0.30314883629962835
     },
     {
       "name": "新北市金山區",
       "county": "新北市",
-      "current": 19492,
-      "previous": 19512,
-      "change": -20,
-      "rate": -0.1025010250102501
+      "current": 19481,
+      "previous": 19492,
+      "change": -11,
+      "rate": -0.0564334085778781
     },
     {
       "name": "新北市萬里區",
       "county": "新北市",
-      "current": 19931,
-      "previous": 19970,
-      "change": -39,
-      "rate": -0.19529293940911366
+      "current": 19899,
+      "previous": 19931,
+      "change": -32,
+      "rate": -0.1605539109929256
     },
     {
       "name": "新北市烏來區",
       "county": "新北市",
-      "current": 6136,
-      "previous": 6128,
-      "change": 8,
-      "rate": 0.13054830287206268
+      "current": 6133,
+      "previous": 6136,
+      "change": -3,
+      "rate": -0.04889178617992178
     },
     {
       "name": "臺北市松山區",
       "county": "臺北市",
-      "current": 185603,
-      "previous": 185700,
-      "change": -97,
-      "rate": -0.052234787291330104
+      "current": 185607,
+      "previous": 185603,
+      "change": 4,
+      "rate": 0.0021551375785951736
     },
     {
       "name": "臺北市信義區",
       "county": "臺北市",
-      "current": 199142,
-      "previous": 199198,
-      "change": -56,
-      "rate": -0.028112732055542725
+      "current": 198982,
+      "previous": 199142,
+      "change": -160,
+      "rate": -0.08034467867150073
     },
     {
       "name": "臺北市大安區",
       "county": "臺北市",
-      "current": 279535,
-      "previous": 279617,
-      "change": -82,
-      "rate": -0.02932582782878008
+      "current": 279628,
+      "previous": 279535,
+      "change": 93,
+      "rate": 0.033269536909510435
     },
     {
       "name": "臺北市中山區",
       "county": "臺北市",
-      "current": 210371,
-      "previous": 210441,
-      "change": -70,
-      "rate": -0.03326348002528025
+      "current": 210414,
+      "previous": 210371,
+      "change": 43,
+      "rate": 0.02044007966877564
     },
     {
       "name": "臺北市中正區",
       "county": "臺北市",
-      "current": 142557,
-      "previous": 142673,
-      "change": -116,
-      "rate": -0.08130480188963574
+      "current": 142571,
+      "previous": 142557,
+      "change": 14,
+      "rate": 0.009820633150248673
     },
     {
       "name": "臺北市大同區",
       "county": "臺北市",
-      "current": 115611,
-      "previous": 115605,
-      "change": 6,
-      "rate": 0.005190086933956144
+      "current": 115548,
+      "previous": 115611,
+      "change": -63,
+      "rate": -0.05449308456807743
     },
     {
       "name": "臺北市萬華區",
       "county": "臺北市",
-      "current": 167057,
-      "previous": 167175,
-      "change": -118,
-      "rate": -0.0705847166143263
+      "current": 166954,
+      "previous": 167057,
+      "change": -103,
+      "rate": -0.06165560257876054
     },
     {
       "name": "臺北市文山區",
       "county": "臺北市",
-      "current": 252020,
-      "previous": 252102,
-      "change": -82,
-      "rate": -0.03252651704468826
+      "current": 252060,
+      "previous": 252020,
+      "change": 40,
+      "rate": 0.015871756209824617
     },
     {
       "name": "臺北市南港區",
       "county": "臺北市",
-      "current": 111382,
-      "previous": 111371,
-      "change": 11,
-      "rate": 0.00987689793572833
+      "current": 111453,
+      "previous": 111382,
+      "change": 71,
+      "rate": 0.06374459068790289
     },
     {
       "name": "臺北市內湖區",
       "county": "臺北市",
-      "current": 265417,
-      "previous": 265437,
-      "change": -20,
-      "rate": -0.007534744590995227
+      "current": 265332,
+      "previous": 265417,
+      "change": -85,
+      "rate": -0.03202507751952588
     },
     {
       "name": "臺北市士林區",
       "county": "臺北市",
-      "current": 255401,
-      "previous": 255580,
-      "change": -179,
-      "rate": -0.07003677909069567
+      "current": 255306,
+      "previous": 255401,
+      "change": -95,
+      "rate": -0.037196408784617135
     },
     {
       "name": "臺北市北投區",
       "county": "臺北市",
-      "current": 233970,
-      "previous": 233973,
-      "change": -3,
-      "rate": -0.0012821992281160648
+      "current": 233937,
+      "previous": 233970,
+      "change": -33,
+      "rate": -0.014104372355430182
     },
     {
       "name": "桃園市桃園區",
       "county": "桃園市",
-      "current": 478480,
-      "previous": 478459,
-      "change": 21,
-      "rate": 0.004389090810288865
+      "current": 478557,
+      "previous": 478480,
+      "change": 77,
+      "rate": 0.016092626651061693
     },
     {
       "name": "桃園市中壢區",
       "county": "桃園市",
-      "current": 438749,
-      "previous": 438835,
-      "change": -86,
-      "rate": -0.01959734296489569
+      "current": 438766,
+      "previous": 438749,
+      "change": 17,
+      "rate": 0.0038746527057611528
     },
     {
       "name": "桃園市大溪區",
       "county": "桃園市",
-      "current": 93251,
-      "previous": 93278,
-      "change": -27,
-      "rate": -0.028945732112609618
+      "current": 93218,
+      "previous": 93251,
+      "change": -33,
+      "rate": -0.03538836044653677
     },
     {
       "name": "桃園市楊梅區",
       "county": "桃園市",
-      "current": 183194,
-      "previous": 183153,
-      "change": 41,
-      "rate": 0.022385655708615202
+      "current": 183195,
+      "previous": 183194,
+      "change": 1,
+      "rate": 0.00054586940620326
     },
     {
       "name": "桃園市蘆竹區",
       "county": "桃園市",
-      "current": 170812,
-      "previous": 170858,
-      "change": -46,
-      "rate": -0.026922941858151212
+      "current": 170835,
+      "previous": 170812,
+      "change": 23,
+      "rate": 0.013465096129077581
     },
     {
       "name": "桃園市大園區",
       "county": "桃園市",
-      "current": 91804,
-      "previous": 91749,
-      "change": 55,
-      "rate": 0.05994615745130737
+      "current": 91898,
+      "previous": 91804,
+      "change": 94,
+      "rate": 0.10239205263387215
     },
     {
       "name": "桃園市龜山區",
       "county": "桃園市",
-      "current": 190727,
-      "previous": 190506,
-      "change": 221,
-      "rate": 0.11600684492876864
+      "current": 190886,
+      "previous": 190727,
+      "change": 159,
+      "rate": 0.08336522883493161
     },
     {
       "name": "桃園市八德區",
       "county": "桃園市",
-      "current": 216878,
-      "previous": 216891,
-      "change": -13,
-      "rate": -0.005993794117782665
+      "current": 216859,
+      "previous": 216878,
+      "change": -19,
+      "rate": -0.008760685731148387
     },
     {
       "name": "桃園市龍潭區",
       "county": "桃園市",
-      "current": 126537,
-      "previous": 126607,
-      "change": -70,
-      "rate": -0.05528920201884572
+      "current": 126596,
+      "previous": 126537,
+      "change": 59,
+      "rate": 0.046626678362850386
     },
     {
       "name": "桃園市平鎮區",
       "county": "桃園市",
-      "current": 226786,
-      "previous": 226901,
-      "change": -115,
-      "rate": -0.050682896946245275
+      "current": 226704,
+      "previous": 226786,
+      "change": -82,
+      "rate": -0.036157434762286916
     },
     {
       "name": "桃園市新屋區",
       "county": "桃園市",
-      "current": 49772,
-      "previous": 49752,
-      "change": 20,
-      "rate": 0.04019938896928767
+      "current": 49784,
+      "previous": 49772,
+      "change": 12,
+      "rate": 0.02410994133247609
     },
     {
       "name": "桃園市觀音區",
       "county": "桃園市",
-      "current": 78458,
-      "previous": 78376,
-      "change": 82,
-      "rate": 0.1046238644483005
+      "current": 78565,
+      "previous": 78458,
+      "change": 107,
+      "rate": 0.136378699431543
     },
     {
       "name": "桃園市復興區",
       "county": "桃園市",
-      "current": 13272,
-      "previous": 13246,
-      "change": 26,
-      "rate": 0.19628567114600634
+      "current": 13287,
+      "previous": 13272,
+      "change": 15,
+      "rate": 0.11301989150090416
     },
     {
       "name": "臺中市中區",
       "county": "臺中市",
-      "current": 17982,
-      "previous": 18011,
-      "change": -29,
-      "rate": -0.16101271445227916
+      "current": 17921,
+      "previous": 17982,
+      "change": -61,
+      "rate": -0.3392281170058948
     },
     {
       "name": "臺中市東區",
       "county": "臺中市",
-      "current": 77590,
-      "previous": 77642,
-      "change": -52,
-      "rate": -0.06697406043120992
+      "current": 77594,
+      "previous": 77590,
+      "change": 4,
+      "rate": 0.005155303518494652
     },
     {
       "name": "臺中市南區",
       "county": "臺中市",
-      "current": 128399,
-      "previous": 128416,
-      "change": -17,
-      "rate": -0.013238225766259656
+      "current": 128425,
+      "previous": 128399,
+      "change": 26,
+      "rate": 0.020249378889243684
     },
     {
       "name": "臺中市西區",
       "county": "臺中市",
-      "current": 112456,
-      "previous": 112576,
-      "change": -120,
-      "rate": -0.10659465605457646
+      "current": 112415,
+      "previous": 112456,
+      "change": -41,
+      "rate": -0.036458703848616346
     },
     {
       "name": "臺中市北區",
       "county": "臺中市",
-      "current": 142994,
-      "previous": 143045,
-      "change": -51,
-      "rate": -0.03565311615225978
+      "current": 142958,
+      "previous": 142994,
+      "change": -36,
+      "rate": -0.025175881505517715
     },
     {
       "name": "臺中市西屯區",
       "county": "臺中市",
-      "current": 238590,
-      "previous": 238568,
-      "change": 22,
-      "rate": 0.009221689413500553
+      "current": 238702,
+      "previous": 238590,
+      "change": 112,
+      "rate": 0.04694245358145773
     },
     {
       "name": "臺中市南屯區",
       "county": "臺中市",
-      "current": 186127,
-      "previous": 186094,
-      "change": 33,
-      "rate": 0.017732973658473674
+      "current": 186258,
+      "previous": 186127,
+      "change": 131,
+      "rate": 0.07038205096520117
     },
     {
       "name": "臺中市北屯區",
       "county": "臺中市",
-      "current": 319237,
-      "previous": 319081,
-      "change": 156,
-      "rate": 0.04889040713799944
+      "current": 319533,
+      "previous": 319237,
+      "change": 296,
+      "rate": 0.09272108182948718
     },
     {
       "name": "臺中市豐原區",
       "county": "臺中市",
-      "current": 160621,
-      "previous": 160762,
-      "change": -141,
-      "rate": -0.08770729401226658
+      "current": 160526,
+      "previous": 160621,
+      "change": -95,
+      "rate": -0.05914544175419155
     },
     {
       "name": "臺中市東勢區",
       "county": "臺中市",
-      "current": 46030,
-      "previous": 46059,
-      "change": -29,
-      "rate": -0.06296272172648125
+      "current": 46006,
+      "previous": 46030,
+      "change": -24,
+      "rate": -0.052139908755159683
     },
     {
       "name": "臺中市大甲區",
       "county": "臺中市",
-      "current": 72394,
-      "previous": 72433,
-      "change": -39,
-      "rate": -0.05384286167906893
+      "current": 72381,
+      "previous": 72394,
+      "change": -13,
+      "rate": -0.01795728927811697
     },
     {
       "name": "臺中市清水區",
       "county": "臺中市",
-      "current": 90359,
-      "previous": 90396,
-      "change": -37,
-      "rate": -0.040931014646665785
+      "current": 90347,
+      "previous": 90359,
+      "change": -12,
+      "rate": -0.013280359455062585
     },
     {
       "name": "臺中市沙鹿區",
       "county": "臺中市",
-      "current": 101957,
-      "previous": 101911,
-      "change": 46,
-      "rate": 0.04513742383059729
+      "current": 101989,
+      "previous": 101957,
+      "change": 32,
+      "rate": 0.03138578027992193
     },
     {
       "name": "臺中市梧棲區",
       "county": "臺中市",
-      "current": 68006,
-      "previous": 67903,
-      "change": 103,
-      "rate": 0.15168696522981312
+      "current": 68100,
+      "previous": 68006,
+      "change": 94,
+      "rate": 0.13822309796194454
     },
     {
       "name": "臺中市后里區",
       "county": "臺中市",
-      "current": 52503,
-      "previous": 52498,
-      "change": 5,
-      "rate": 0.009524172349422835
+      "current": 52529,
+      "previous": 52503,
+      "change": 26,
+      "rate": 0.04952097975353789
     },
     {
       "name": "臺中市神岡區",
       "county": "臺中市",
-      "current": 62993,
-      "previous": 62994,
-      "change": -1,
-      "rate": -0.0015874527732799948
+      "current": 62939,
+      "previous": 62993,
+      "change": -54,
+      "rate": -0.08572381058212818
     },
     {
       "name": "臺中市潭子區",
       "county": "臺中市",
-      "current": 109089,
-      "previous": 109143,
-      "change": -54,
-      "rate": -0.04947637503092273
+      "current": 109097,
+      "previous": 109089,
+      "change": 8,
+      "rate": 0.007333461668912539
     },
     {
       "name": "臺中市大雅區",
       "county": "臺中市",
-      "current": 94094,
-      "previous": 94107,
-      "change": -13,
-      "rate": -0.013814062715844731
+      "current": 94061,
+      "previous": 94094,
+      "change": -33,
+      "rate": -0.03507131166705635
     },
     {
       "name": "臺中市新社區",
       "county": "臺中市",
-      "current": 22383,
-      "previous": 22416,
-      "change": -33,
-      "rate": -0.14721627408993576
+      "current": 22368,
+      "previous": 22383,
+      "change": -15,
+      "rate": -0.06701514542286557
     },
     {
       "name": "臺中市石岡區",
       "county": "臺中市",
-      "current": 13532,
-      "previous": 13548,
-      "change": -16,
-      "rate": -0.11809861234130499
+      "current": 13514,
+      "previous": 13532,
+      "change": -18,
+      "rate": -0.13301803133313625
     },
     {
       "name": "臺中市外埔區",
       "county": "臺中市",
-      "current": 30622,
-      "previous": 30632,
-      "change": -10,
-      "rate": -0.03264559937320449
+      "current": 30596,
+      "previous": 30622,
+      "change": -26,
+      "rate": -0.08490627653321141
     },
     {
       "name": "臺中市大安區",
       "county": "臺中市",
-      "current": 17298,
-      "previous": 17333,
-      "change": -35,
-      "rate": -0.20192696013384875
+      "current": 17282,
+      "previous": 17298,
+      "change": -16,
+      "rate": -0.09249624234015492
     },
     {
       "name": "臺中市烏日區",
       "county": "臺中市",
-      "current": 82431,
-      "previous": 82368,
-      "change": 63,
-      "rate": 0.07648601398601398
+      "current": 82563,
+      "previous": 82431,
+      "change": 132,
+      "rate": 0.16013393019616406
     },
     {
       "name": "臺中市大肚區",
       "county": "臺中市",
-      "current": 54740,
-      "previous": 54794,
-      "change": -54,
-      "rate": -0.09855093623389422
+      "current": 54701,
+      "previous": 54740,
+      "change": -39,
+      "rate": -0.0712458896602119
     },
     {
       "name": "臺中市龍井區",
       "county": "臺中市",
-      "current": 79362,
-      "previous": 79332,
-      "change": 30,
-      "rate": 0.037815761609438815
+      "current": 79394,
+      "previous": 79362,
+      "change": 32,
+      "rate": 0.040321564476701696
     },
     {
       "name": "臺中市霧峰區",
       "county": "臺中市",
-      "current": 62013,
-      "previous": 62041,
-      "change": -28,
-      "rate": -0.045131445334536835
+      "current": 61969,
+      "previous": 62013,
+      "change": -44,
+      "rate": -0.07095286472191314
     },
     {
       "name": "臺中市太平區",
       "county": "臺中市",
-      "current": 201865,
-      "previous": 201762,
-      "change": 103,
-      "rate": 0.0510502473211011
+      "current": 201871,
+      "previous": 201865,
+      "change": 6,
+      "rate": 0.00297228345676566
     },
     {
       "name": "臺中市大里區",
       "county": "臺中市",
-      "current": 210041,
-      "previous": 210097,
-      "change": -56,
-      "rate": -0.026654354893215992
+      "current": 210057,
+      "previous": 210041,
+      "change": 16,
+      "rate": 0.007617560381068458
     },
     {
       "name": "臺中市和平區",
       "county": "臺中市",
-      "current": 10380,
-      "previous": 10405,
-      "change": -25,
-      "rate": -0.2402691013935608
+      "current": 10382,
+      "previous": 10380,
+      "change": 2,
+      "rate": 0.01926782273603083
     },
     {
       "name": "臺南市新營區",
       "county": "臺南市",
-      "current": 73991,
-      "previous": 74043,
-      "change": -52,
-      "rate": -0.07022946125899815
+      "current": 73944,
+      "previous": 73991,
+      "change": -47,
+      "rate": -0.06352123906961657
     },
     {
       "name": "臺南市鹽水區",
       "county": "臺南市",
-      "current": 23247,
-      "previous": 23278,
-      "change": -31,
-      "rate": -0.1331729530028353
+      "current": 23227,
+      "previous": 23247,
+      "change": -20,
+      "rate": -0.08603260635780961
     },
     {
       "name": "臺南市白河區",
       "county": "臺南市",
-      "current": 24627,
-      "previous": 24661,
-      "change": -34,
-      "rate": -0.13786951056323749
+      "current": 24595,
+      "previous": 24627,
+      "change": -32,
+      "rate": -0.1299386851829293
     },
     {
       "name": "臺南市柳營區",
       "county": "臺南市",
-      "current": 19617,
-      "previous": 19636,
-      "change": -19,
-      "rate": -0.0967610511305765
+      "current": 19586,
+      "previous": 19617,
+      "change": -31,
+      "rate": -0.15802620176377632
     },
     {
       "name": "臺南市後壁區",
       "county": "臺南市",
-      "current": 20552,
-      "previous": 20566,
-      "change": -14,
-      "rate": -0.06807351940095302
+      "current": 20536,
+      "previous": 20552,
+      "change": -16,
+      "rate": -0.07785130400934215
     },
     {
       "name": "臺南市東山區",
       "county": "臺南市",
-      "current": 18160,
-      "previous": 18208,
-      "change": -48,
-      "rate": -0.26362038664323373
+      "current": 18150,
+      "previous": 18160,
+      "change": -10,
+      "rate": -0.05506607929515419
     },
     {
       "name": "臺南市麻豆區",
       "county": "臺南市",
-      "current": 42529,
-      "previous": 42550,
-      "change": -21,
-      "rate": -0.04935370152761458
+      "current": 42487,
+      "previous": 42529,
+      "change": -42,
+      "rate": -0.09875614286722002
     },
     {
       "name": "臺南市下營區",
       "county": "臺南市",
-      "current": 21460,
-      "previous": 21494,
-      "change": -34,
-      "rate": -0.15818367916627896
+      "current": 21441,
+      "previous": 21460,
+      "change": -19,
+      "rate": -0.08853681267474371
     },
     {
       "name": "臺南市六甲區",
       "county": "臺南市",
-      "current": 20610,
-      "previous": 20633,
-      "change": -23,
-      "rate": -0.11147191392429603
+      "current": 20599,
+      "previous": 20610,
+      "change": -11,
+      "rate": -0.053372149442018436
     },
     {
       "name": "臺南市官田區",
       "county": "臺南市",
-      "current": 20470,
-      "previous": 20469,
-      "change": 1,
-      "rate": 0.004885436513752504
+      "current": 20434,
+      "previous": 20470,
+      "change": -36,
+      "rate": -0.17586712261846604
     },
     {
       "name": "臺南市大內區",
       "county": "臺南市",
-      "current": 8322,
-      "previous": 8335,
-      "change": -13,
-      "rate": -0.15596880623875226
+      "current": 8311,
+      "previous": 8322,
+      "change": -11,
+      "rate": -0.13217976447969237
     },
     {
       "name": "臺南市佳里區",
       "county": "臺南市",
-      "current": 58014,
-      "previous": 58045,
-      "change": -31,
-      "rate": -0.05340683952106125
+      "current": 57994,
+      "previous": 58014,
+      "change": -20,
+      "rate": -0.03447443720481263
     },
     {
       "name": "臺南市學甲區",
       "county": "臺南市",
-      "current": 24227,
-      "previous": 24261,
-      "change": -34,
-      "rate": -0.140142615720704
+      "current": 24222,
+      "previous": 24227,
+      "change": -5,
+      "rate": -0.020638131010855657
     },
     {
       "name": "臺南市西港區",
       "county": "臺南市",
-      "current": 24707,
-      "previous": 24731,
-      "change": -24,
-      "rate": -0.09704419554405402
+      "current": 24702,
+      "previous": 24707,
+      "change": -5,
+      "rate": -0.02023717974663051
     },
     {
       "name": "臺南市七股區",
       "county": "臺南市",
-      "current": 20181,
-      "previous": 20235,
-      "change": -54,
-      "rate": -0.2668643439584878
+      "current": 20125,
+      "previous": 20181,
+      "change": -56,
+      "rate": -0.2774887270204648
     },
     {
       "name": "臺南市將軍區",
       "county": "臺南市",
-      "current": 17345,
-      "previous": 17376,
-      "change": -31,
-      "rate": -0.17840699815837938
+      "current": 17301,
+      "previous": 17345,
+      "change": -44,
+      "rate": -0.253675410781205
     },
     {
       "name": "臺南市北門區",
       "county": "臺南市",
-      "current": 9297,
-      "previous": 9301,
-      "change": -4,
-      "rate": -0.04300612837329319
+      "current": 9281,
+      "previous": 9297,
+      "change": -16,
+      "rate": -0.17209852640636764
     },
     {
       "name": "臺南市新化區",
       "county": "臺南市",
-      "current": 41731,
+      "current": 41742,
       "previous": 41731,
-      "change": 0,
-      "rate": 0
+      "change": 11,
+      "rate": 0.026359301238887158
     },
     {
       "name": "臺南市善化區",
       "county": "臺南市",
-      "current": 53992,
-      "previous": 53985,
-      "change": 7,
-      "rate": 0.012966564786514773
+      "current": 54034,
+      "previous": 53992,
+      "change": 42,
+      "rate": 0.07778930211883242
     },
     {
       "name": "臺南市新市區",
       "county": "臺南市",
-      "current": 38171,
-      "previous": 38219,
-      "change": -48,
-      "rate": -0.1255919830450823
+      "current": 38166,
+      "previous": 38171,
+      "change": -5,
+      "rate": -0.013098949464252966
     },
     {
       "name": "臺南市安定區",
       "county": "臺南市",
-      "current": 29630,
-      "previous": 29661,
-      "change": -31,
-      "rate": -0.10451434543676881
+      "current": 29576,
+      "previous": 29630,
+      "change": -54,
+      "rate": -0.1822477219034762
     },
     {
       "name": "臺南市山上區",
       "county": "臺南市",
-      "current": 6692,
-      "previous": 6696,
-      "change": -4,
-      "rate": -0.05973715651135006
+      "current": 6689,
+      "previous": 6692,
+      "change": -3,
+      "rate": -0.044829647340107595
     },
     {
       "name": "臺南市玉井區",
       "county": "臺南市",
-      "current": 12509,
-      "previous": 12526,
-      "change": -17,
-      "rate": -0.1357177071690883
+      "current": 12487,
+      "previous": 12509,
+      "change": -22,
+      "rate": -0.17587337117275562
     },
     {
       "name": "臺南市楠西區",
       "county": "臺南市",
-      "current": 8222,
-      "previous": 8243,
-      "change": -21,
-      "rate": -0.25476161591653523
+      "current": 8220,
+      "previous": 8222,
+      "change": -2,
+      "rate": -0.024324981756263683
     },
     {
       "name": "臺南市南化區",
       "county": "臺南市",
-      "current": 7464,
-      "previous": 7485,
-      "change": -21,
-      "rate": -0.280561122244489
+      "current": 7441,
+      "previous": 7464,
+      "change": -23,
+      "rate": -0.30814576634512325
     },
     {
       "name": "臺南市左鎮區",
       "county": "臺南市",
-      "current": 4034,
-      "previous": 4037,
-      "change": -3,
-      "rate": -0.07431260837255388
+      "current": 4025,
+      "previous": 4034,
+      "change": -9,
+      "rate": -0.22310361923648983
     },
     {
       "name": "臺南市仁德區",
       "county": "臺南市",
-      "current": 77807,
-      "previous": 77841,
-      "change": -34,
-      "rate": -0.043678781105073165
+      "current": 77784,
+      "previous": 77807,
+      "change": -23,
+      "rate": -0.029560322336036605
     },
     {
       "name": "臺南市歸仁區",
       "county": "臺南市",
-      "current": 71219,
-      "previous": 71186,
-      "change": 33,
-      "rate": 0.04635742983170848
+      "current": 71254,
+      "previous": 71219,
+      "change": 35,
+      "rate": 0.04914418905067468
     },
     {
       "name": "臺南市關廟區",
       "county": "臺南市",
-      "current": 32912,
-      "previous": 32935,
-      "change": -23,
-      "rate": -0.06983452254440566
+      "current": 32855,
+      "previous": 32912,
+      "change": -57,
+      "rate": -0.17318911035488577
     },
     {
       "name": "臺南市龍崎區",
       "county": "臺南市",
-      "current": 3148,
-      "previous": 3160,
-      "change": -12,
-      "rate": -0.37974683544303794
+      "current": 3140,
+      "previous": 3148,
+      "change": -8,
+      "rate": -0.25412960609911056
     },
     {
       "name": "臺南市永康區",
       "county": "臺南市",
-      "current": 235949,
-      "previous": 235899,
-      "change": 50,
-      "rate": 0.02119551163845544
+      "current": 235956,
+      "previous": 235949,
+      "change": 7,
+      "rate": 0.0029667428130655355
     },
     {
       "name": "臺南市東區",
       "county": "臺南市",
-      "current": 179347,
-      "previous": 179467,
-      "change": -120,
-      "rate": -0.06686466035538567
+      "current": 179317,
+      "previous": 179347,
+      "change": -30,
+      "rate": -0.01672734977445957
     },
     {
       "name": "臺南市南區",
       "county": "臺南市",
-      "current": 118186,
-      "previous": 118231,
-      "change": -45,
-      "rate": -0.03806108381050655
+      "current": 118076,
+      "previous": 118186,
+      "change": -110,
+      "rate": -0.09307362970233361
     },
     {
       "name": "臺南市北區",
       "county": "臺南市",
-      "current": 125005,
-      "previous": 125012,
-      "change": -7,
-      "rate": -0.005599462451604646
+      "current": 124987,
+      "previous": 125005,
+      "change": -18,
+      "rate": -0.014399424023039077
     },
     {
       "name": "臺南市安南區",
       "county": "臺南市",
-      "current": 204591,
-      "previous": 204707,
-      "change": -116,
-      "rate": -0.056666357281382654
+      "current": 204590,
+      "previous": 204591,
+      "change": -1,
+      "rate": -0.0004887800538635619
     },
     {
       "name": "臺南市安平區",
       "county": "臺南市",
-      "current": 71957,
-      "previous": 71958,
-      "change": -1,
-      "rate": -0.0013896995469579478
+      "current": 71980,
+      "previous": 71957,
+      "change": 23,
+      "rate": 0.031963533777116894
     },
     {
       "name": "臺南市中西區",
       "county": "臺南市",
-      "current": 74387,
-      "previous": 74512,
-      "change": -125,
-      "rate": -0.16775821344213013
+      "current": 74334,
+      "previous": 74387,
+      "change": -53,
+      "rate": -0.07124900856332424
     },
     {
       "name": "高雄市鹽埕區",
       "county": "高雄市",
-      "current": 21582,
-      "previous": 21615,
-      "change": -33,
-      "rate": -0.15267175572519084
+      "current": 21562,
+      "previous": 21582,
+      "change": -20,
+      "rate": -0.09266981744045964
     },
     {
       "name": "高雄市鼓山區",
       "county": "高雄市",
-      "current": 140031,
-      "previous": 140117,
-      "change": -86,
-      "rate": -0.06137727756089554
+      "current": 140018,
+      "previous": 140031,
+      "change": -13,
+      "rate": -0.009283658618448773
     },
     {
       "name": "高雄市左營區",
       "county": "高雄市",
-      "current": 197124,
-      "previous": 197219,
-      "change": -95,
-      "rate": -0.04816980108407405
+      "current": 197154,
+      "previous": 197124,
+      "change": 30,
+      "rate": 0.015218847020149754
     },
     {
       "name": "高雄市楠梓區",
       "county": "高雄市",
-      "current": 195162,
-      "previous": 195169,
-      "change": -7,
-      "rate": -0.0035866351725940084
+      "current": 195122,
+      "previous": 195162,
+      "change": -40,
+      "rate": -0.020495793238437813
     },
     {
       "name": "高雄市三民區",
       "county": "高雄市",
-      "current": 327031,
-      "previous": 327213,
-      "change": -182,
-      "rate": -0.055621261991424545
+      "current": 326903,
+      "previous": 327031,
+      "change": -128,
+      "rate": -0.03914002036504184
     },
     {
       "name": "高雄市新興區",
       "county": "高雄市",
-      "current": 49704,
-      "previous": 49686,
-      "change": 18,
-      "rate": 0.036227508754981284
+      "current": 49709,
+      "previous": 49704,
+      "change": 5,
+      "rate": 0.010059552551102528
     },
     {
       "name": "高雄市前金區",
       "county": "高雄市",
-      "current": 27431,
-      "previous": 27427,
-      "change": 4,
-      "rate": 0.014584168884675683
+      "current": 27398,
+      "previous": 27431,
+      "change": -33,
+      "rate": -0.12030184827385075
     },
     {
       "name": "高雄市苓雅區",
       "county": "高雄市",
-      "current": 159603,
-      "previous": 159758,
-      "change": -155,
-      "rate": -0.09702174538990223
+      "current": 159487,
+      "previous": 159603,
+      "change": -116,
+      "rate": -0.07268033808888304
     },
     {
       "name": "高雄市前鎮區",
       "county": "高雄市",
-      "current": 175064,
-      "previous": 175205,
-      "change": -141,
-      "rate": -0.08047715533232498
+      "current": 174925,
+      "previous": 175064,
+      "change": -139,
+      "rate": -0.07939953388475071
     },
     {
       "name": "高雄市旗津區",
       "county": "高雄市",
-      "current": 24368,
-      "previous": 24411,
-      "change": -43,
-      "rate": -0.17615009626807587
+      "current": 24321,
+      "previous": 24368,
+      "change": -47,
+      "rate": -0.19287590282337494
     },
     {
       "name": "高雄市小港區",
       "county": "高雄市",
-      "current": 152877,
-      "previous": 152928,
-      "change": -51,
-      "rate": -0.03334902699309479
+      "current": 152815,
+      "previous": 152877,
+      "change": -62,
+      "rate": -0.040555479241481715
     },
     {
       "name": "高雄市鳳山區",
       "county": "高雄市",
-      "current": 351435,
-      "previous": 351581,
-      "change": -146,
-      "rate": -0.04152670366146066
+      "current": 351383,
+      "previous": 351435,
+      "change": -52,
+      "rate": -0.014796477300211988
     },
     {
       "name": "高雄市林園區",
       "county": "高雄市",
-      "current": 66848,
-      "previous": 66900,
-      "change": -52,
-      "rate": -0.07772795216741404
+      "current": 66798,
+      "previous": 66848,
+      "change": -50,
+      "rate": -0.07479655337482048
     },
     {
       "name": "高雄市大寮區",
       "county": "高雄市",
-      "current": 111590,
-      "previous": 111663,
-      "change": -73,
-      "rate": -0.06537528097937545
+      "current": 111568,
+      "previous": 111590,
+      "change": -22,
+      "rate": -0.01971502822833587
     },
     {
       "name": "高雄市大樹區",
       "county": "高雄市",
-      "current": 39665,
-      "previous": 39688,
-      "change": -23,
-      "rate": -0.057952025801249744
+      "current": 39606,
+      "previous": 39665,
+      "change": -59,
+      "rate": -0.14874574561956386
     },
     {
       "name": "高雄市大社區",
       "county": "高雄市",
-      "current": 33508,
-      "previous": 33475,
-      "change": 33,
-      "rate": 0.09858103061986558
+      "current": 33513,
+      "previous": 33508,
+      "change": 5,
+      "rate": 0.014921809717082488
     },
     {
       "name": "高雄市仁武區",
       "county": "高雄市",
-      "current": 100840,
-      "previous": 100748,
-      "change": 92,
-      "rate": 0.09131694921983563
+      "current": 100838,
+      "previous": 100840,
+      "change": -2,
+      "rate": -0.0019833399444664813
     },
     {
       "name": "高雄市鳥松區",
       "county": "高雄市",
-      "current": 43309,
-      "previous": 43327,
-      "change": -18,
-      "rate": -0.041544533431809264
+      "current": 43269,
+      "previous": 43309,
+      "change": -40,
+      "rate": -0.09235955575053684
     },
     {
       "name": "高雄市岡山區",
       "county": "高雄市",
-      "current": 94061,
-      "previous": 94129,
-      "change": -68,
-      "rate": -0.07224128589488893
+      "current": 93992,
+      "previous": 94061,
+      "change": -69,
+      "rate": -0.07335665153464241
     },
     {
       "name": "高雄市橋頭區",
       "county": "高雄市",
-      "current": 43870,
-      "previous": 43849,
-      "change": 21,
-      "rate": 0.0478916280872996
+      "current": 43948,
+      "previous": 43870,
+      "change": 78,
+      "rate": 0.17779803966263963
     },
     {
       "name": "高雄市燕巢區",
       "county": "高雄市",
-      "current": 28198,
-      "previous": 28208,
-      "change": -10,
-      "rate": -0.03545093590470788
+      "current": 28161,
+      "previous": 28198,
+      "change": -37,
+      "rate": -0.1312149797858004
     },
     {
       "name": "高雄市田寮區",
       "county": "高雄市",
-      "current": 5979,
-      "previous": 5993,
-      "change": -14,
-      "rate": -0.23360587351910564
+      "current": 5977,
+      "previous": 5979,
+      "change": -2,
+      "rate": -0.03345040976751965
     },
     {
       "name": "高雄市阿蓮區",
       "county": "高雄市",
-      "current": 26499,
-      "previous": 26522,
-      "change": -23,
-      "rate": -0.08672045848729357
+      "current": 26468,
+      "previous": 26499,
+      "change": -31,
+      "rate": -0.11698554662440092
     },
     {
       "name": "高雄市路竹區",
       "county": "高雄市",
-      "current": 48440,
-      "previous": 48470,
-      "change": -30,
-      "rate": -0.061893955023726015
+      "current": 48381,
+      "previous": 48440,
+      "change": -59,
+      "rate": -0.1218001651527663
     },
     {
       "name": "高雄市湖內區",
       "county": "高雄市",
-      "current": 29125,
-      "previous": 29143,
-      "change": -18,
-      "rate": -0.061764403115671
+      "current": 29118,
+      "previous": 29125,
+      "change": -7,
+      "rate": -0.0240343347639485
     },
     {
       "name": "高雄市茄萣區",
       "county": "高雄市",
-      "current": 28424,
-      "previous": 28441,
-      "change": -17,
-      "rate": -0.059772863120143446
+      "current": 28387,
+      "previous": 28424,
+      "change": -37,
+      "rate": -0.13017168589924008
     },
     {
       "name": "高雄市永安區",
       "county": "高雄市",
-      "current": 13390,
-      "previous": 13394,
-      "change": -4,
-      "rate": -0.029864118261908316
+      "current": 13381,
+      "previous": 13390,
+      "change": -9,
+      "rate": -0.06721433905899926
     },
     {
       "name": "高雄市彌陀區",
       "county": "高雄市",
-      "current": 17584,
-      "previous": 17602,
-      "change": -18,
-      "rate": -0.10226110669242132
+      "current": 17558,
+      "previous": 17584,
+      "change": -26,
+      "rate": -0.14786169244767972
     },
     {
       "name": "高雄市梓官區",
       "county": "高雄市",
-      "current": 34509,
-      "previous": 34529,
-      "change": -20,
-      "rate": -0.057922326160618605
+      "current": 34494,
+      "previous": 34509,
+      "change": -15,
+      "rate": -0.04346692167260714
     },
     {
       "name": "高雄市旗山區",
       "county": "高雄市",
-      "current": 32894,
-      "previous": 32960,
-      "change": -66,
-      "rate": -0.20024271844660194
+      "current": 32836,
+      "previous": 32894,
+      "change": -58,
+      "rate": -0.1763239496564723
     },
     {
       "name": "高雄市美濃區",
       "county": "高雄市",
-      "current": 35595,
-      "previous": 35639,
-      "change": -44,
-      "rate": -0.12346025421588709
+      "current": 35568,
+      "previous": 35595,
+      "change": -27,
+      "rate": -0.07585335018963338
     },
     {
       "name": "高雄市六龜區",
       "county": "高雄市",
-      "current": 11029,
-      "previous": 11038,
-      "change": -9,
-      "rate": -0.08153651023736184
+      "current": 11009,
+      "previous": 11029,
+      "change": -20,
+      "rate": -0.18134010336385892
     },
     {
       "name": "高雄市甲仙區",
       "county": "高雄市",
-      "current": 5189,
-      "previous": 5197,
-      "change": -8,
-      "rate": -0.1539349624783529
+      "current": 5172,
+      "previous": 5189,
+      "change": -17,
+      "rate": -0.32761611100404703
     },
     {
       "name": "高雄市杉林區",
       "county": "高雄市",
-      "current": 10359,
-      "previous": 10382,
-      "change": -23,
-      "rate": -0.22153727605471008
+      "current": 10345,
+      "previous": 10359,
+      "change": -14,
+      "rate": -0.1351481803262863
     },
     {
       "name": "高雄市內門區",
       "county": "高雄市",
-      "current": 12415,
-      "previous": 12453,
-      "change": -38,
-      "rate": -0.3051473540512326
+      "current": 12395,
+      "previous": 12415,
+      "change": -20,
+      "rate": -0.16109544905356424
     },
     {
       "name": "高雄市茂林區",
       "county": "高雄市",
-      "current": 1908,
-      "previous": 1905,
-      "change": 3,
-      "rate": 0.15748031496062992
+      "current": 1893,
+      "previous": 1908,
+      "change": -15,
+      "rate": -0.7861635220125787
     },
     {
       "name": "高雄市桃源區",
       "county": "高雄市",
-      "current": 4167,
-      "previous": 4168,
-      "change": -1,
-      "rate": -0.02399232245681382
+      "current": 4155,
+      "previous": 4167,
+      "change": -12,
+      "rate": -0.28797696184305255
     },
     {
       "name": "高雄市那瑪夏區",
       "county": "高雄市",
-      "current": 3088,
+      "current": 3087,
       "previous": 3088,
-      "change": 0,
-      "rate": 0
+      "change": -1,
+      "rate": -0.032383419689119175
     },
     {
       "name": "宜蘭縣宜蘭市",
       "county": "宜蘭縣",
-      "current": 93899,
-      "previous": 93912,
+      "current": 93886,
+      "previous": 93899,
       "change": -13,
-      "rate": -0.013842746400885935
+      "rate": -0.013844662882458813
     },
     {
       "name": "宜蘭縣羅東鎮",
       "county": "宜蘭縣",
-      "current": 68038,
-      "previous": 68096,
-      "change": -58,
-      "rate": -0.08517387218045112
+      "current": 67952,
+      "previous": 68038,
+      "change": -86,
+      "rate": -0.12639995296745937
     },
     {
       "name": "宜蘭縣蘇澳鎮",
       "county": "宜蘭縣",
-      "current": 36174,
-      "previous": 36216,
-      "change": -42,
-      "rate": -0.11597084161696489
+      "current": 36146,
+      "previous": 36174,
+      "change": -28,
+      "rate": -0.07740366008735557
     },
     {
       "name": "宜蘭縣頭城鎮",
       "county": "宜蘭縣",
-      "current": 27897,
-      "previous": 27924,
-      "change": -27,
-      "rate": -0.09669101847872798
+      "current": 27857,
+      "previous": 27897,
+      "change": -40,
+      "rate": -0.14338459332544717
     },
     {
       "name": "宜蘭縣礁溪鄉",
       "county": "宜蘭縣",
-      "current": 36502,
-      "previous": 36514,
-      "change": -12,
-      "rate": -0.03286410691789451
+      "current": 36484,
+      "previous": 36502,
+      "change": -18,
+      "rate": -0.0493123664456742
     },
     {
       "name": "宜蘭縣壯圍鄉",
       "county": "宜蘭縣",
-      "current": 24544,
-      "previous": 24562,
-      "change": -18,
-      "rate": -0.07328393453301849
+      "current": 24519,
+      "previous": 24544,
+      "change": -25,
+      "rate": -0.10185788787483703
     },
     {
       "name": "宜蘭縣員山鄉",
       "county": "宜蘭縣",
-      "current": 32251,
-      "previous": 32293,
+      "current": 32209,
+      "previous": 32251,
       "change": -42,
-      "rate": -0.1300591459449416
+      "rate": -0.13022852004589006
     },
     {
       "name": "宜蘭縣冬山鄉",
       "county": "宜蘭縣",
-      "current": 52893,
-      "previous": 52878,
-      "change": 15,
-      "rate": 0.02836718484057642
+      "current": 52951,
+      "previous": 52893,
+      "change": 58,
+      "rate": 0.10965534191669975
     },
     {
       "name": "宜蘭縣五結鄉",
       "county": "宜蘭縣",
-      "current": 41691,
-      "previous": 41718,
-      "change": -27,
-      "rate": -0.06472026463397094
+      "current": 41642,
+      "previous": 41691,
+      "change": -49,
+      "rate": -0.11753136168477608
     },
     {
       "name": "宜蘭縣三星鄉",
       "county": "宜蘭縣",
-      "current": 21454,
-      "previous": 21507,
-      "change": -53,
-      "rate": -0.24643139442972056
+      "current": 21461,
+      "previous": 21454,
+      "change": 7,
+      "rate": 0.03262794816817377
     },
     {
       "name": "宜蘭縣大同鄉",
       "county": "宜蘭縣",
-      "current": 6044,
-      "previous": 6039,
-      "change": 5,
-      "rate": 0.08279516476237787
+      "current": 6033,
+      "previous": 6044,
+      "change": -11,
+      "rate": -0.18199867637326275
     },
     {
       "name": "宜蘭縣南澳鄉",
       "county": "宜蘭縣",
-      "current": 6226,
-      "previous": 6224,
-      "change": 2,
-      "rate": 0.032133676092544985
+      "current": 6229,
+      "previous": 6226,
+      "change": 3,
+      "rate": 0.04818503051718599
     },
     {
       "name": "新竹縣竹北市",
       "county": "新竹縣",
-      "current": 221317,
-      "previous": 221344,
-      "change": -27,
-      "rate": -0.012198207315310107
+      "current": 221315,
+      "previous": 221317,
+      "change": -2,
+      "rate": -0.0009036811451447471
     },
     {
       "name": "新竹縣關西鎮",
       "county": "新竹縣",
-      "current": 26938,
-      "previous": 27018,
-      "change": -80,
-      "rate": -0.2960988970316086
+      "current": 26835,
+      "previous": 26938,
+      "change": -103,
+      "rate": -0.3823594921671987
     },
     {
       "name": "新竹縣新埔鎮",
       "county": "新竹縣",
-      "current": 33185,
-      "previous": 33202,
-      "change": -17,
-      "rate": -0.05120173483525089
+      "current": 33156,
+      "previous": 33185,
+      "change": -29,
+      "rate": -0.08738888051830646
     },
     {
       "name": "新竹縣竹東鎮",
       "county": "新竹縣",
-      "current": 97468,
-      "previous": 97471,
-      "change": -3,
-      "rate": -0.0030778385365903705
+      "current": 97424,
+      "previous": 97468,
+      "change": -44,
+      "rate": -0.04514302129929823
     },
     {
       "name": "新竹縣湖口鄉",
       "county": "新竹縣",
-      "current": 85128,
-      "previous": 85133,
-      "change": -5,
-      "rate": -0.00587316316821914
+      "current": 85218,
+      "previous": 85128,
+      "change": 90,
+      "rate": 0.1057231463208345
     },
     {
       "name": "新竹縣橫山鄉",
       "county": "新竹縣",
-      "current": 11931,
-      "previous": 11944,
-      "change": -13,
-      "rate": -0.10884125920964502
+      "current": 11927,
+      "previous": 11931,
+      "change": -4,
+      "rate": -0.03352610845696086
     },
     {
       "name": "新竹縣新豐鄉",
       "county": "新竹縣",
-      "current": 60193,
-      "previous": 60206,
-      "change": -13,
-      "rate": -0.021592532305750256
+      "current": 60153,
+      "previous": 60193,
+      "change": -40,
+      "rate": -0.06645290980678817
     },
     {
       "name": "新竹縣芎林鄉",
       "county": "新竹縣",
-      "current": 20288,
-      "previous": 20305,
-      "change": -17,
-      "rate": -0.08372322088155626
+      "current": 20298,
+      "previous": 20288,
+      "change": 10,
+      "rate": 0.04929022082018927
     },
     {
       "name": "新竹縣寶山鄉",
       "county": "新竹縣",
-      "current": 14552,
-      "previous": 14559,
-      "change": -7,
-      "rate": -0.0480802252901985
+      "current": 14560,
+      "previous": 14552,
+      "change": 8,
+      "rate": 0.054975261132490384
     },
     {
       "name": "新竹縣北埔鄉",
       "county": "新竹縣",
-      "current": 8182,
-      "previous": 8200,
-      "change": -18,
-      "rate": -0.21951219512195125
+      "current": 8183,
+      "previous": 8182,
+      "change": 1,
+      "rate": 0.012221950623319482
     },
     {
       "name": "新竹縣峨眉鄉",
       "county": "新竹縣",
-      "current": 4894,
-      "previous": 4907,
-      "change": -13,
-      "rate": -0.26492765437130633
+      "current": 4883,
+      "previous": 4894,
+      "change": -11,
+      "rate": -0.22476501838986515
     },
     {
       "name": "新竹縣尖石鄉",
       "county": "新竹縣",
-      "current": 9547,
-      "previous": 9545,
-      "change": 2,
-      "rate": 0.020953378732320588
+      "current": 9558,
+      "previous": 9547,
+      "change": 11,
+      "rate": 0.11521944066198805
     },
     {
       "name": "新竹縣五峰鄉",
       "county": "新竹縣",
-      "current": 4394,
-      "previous": 4395,
-      "change": -1,
-      "rate": -0.022753128555176336
+      "current": 4398,
+      "previous": 4394,
+      "change": 4,
+      "rate": 0.09103322712790168
     },
     {
       "name": "苗栗縣苗栗市",
       "county": "苗栗縣",
-      "current": 85202,
-      "previous": 85243,
-      "change": -41,
-      "rate": -0.04809779102096359
+      "current": 85120,
+      "previous": 85202,
+      "change": -82,
+      "rate": -0.0962418722565198
     },
     {
       "name": "苗栗縣頭份市",
       "county": "苗栗縣",
-      "current": 108253,
-      "previous": 108280,
-      "change": -27,
-      "rate": -0.024935352789065383
+      "current": 108301,
+      "previous": 108253,
+      "change": 48,
+      "rate": 0.044340572547643016
     },
     {
       "name": "苗栗縣苑裡鎮",
       "county": "苗栗縣",
-      "current": 42825,
-      "previous": 42871,
-      "change": -46,
-      "rate": -0.10729864010636563
+      "current": 42805,
+      "previous": 42825,
+      "change": -20,
+      "rate": -0.046701692936368944
     },
     {
       "name": "苗栗縣通霄鎮",
       "county": "苗栗縣",
-      "current": 30454,
-      "previous": 30461,
-      "change": -7,
-      "rate": -0.02298020419552871
+      "current": 30403,
+      "previous": 30454,
+      "change": -51,
+      "rate": -0.16746568595258424
     },
     {
       "name": "苗栗縣竹南鎮",
       "county": "苗栗縣",
       "current": 91590,
-      "previous": 91602,
-      "change": -12,
-      "rate": -0.013100150651732494
+      "previous": 91590,
+      "change": 0,
+      "rate": 0
     },
     {
       "name": "苗栗縣後龍鎮",
       "county": "苗栗縣",
-      "current": 33331,
-      "previous": 33342,
-      "change": -11,
-      "rate": -0.03299142223022014
+      "current": 33321,
+      "previous": 33331,
+      "change": -10,
+      "rate": -0.03000210014701029
     },
     {
       "name": "苗栗縣卓蘭鎮",
       "county": "苗栗縣",
-      "current": 14273,
-      "previous": 14286,
-      "change": -13,
-      "rate": -0.09099818003639928
+      "current": 14239,
+      "previous": 14273,
+      "change": -34,
+      "rate": -0.23821200868773207
     },
     {
       "name": "苗栗縣大湖鄉",
       "county": "苗栗縣",
-      "current": 12060,
-      "previous": 12094,
-      "change": -34,
-      "rate": -0.2811311394079709
+      "current": 12037,
+      "previous": 12060,
+      "change": -23,
+      "rate": -0.19071310116086237
     },
     {
       "name": "苗栗縣公館鄉",
       "county": "苗栗縣",
-      "current": 30189,
-      "previous": 30218,
-      "change": -29,
-      "rate": -0.09596928982725528
+      "current": 30138,
+      "previous": 30189,
+      "change": -51,
+      "rate": -0.16893570505813377
     },
     {
       "name": "苗栗縣銅鑼鄉",
       "county": "苗栗縣",
-      "current": 16123,
+      "current": 16129,
       "previous": 16123,
-      "change": 0,
-      "rate": 0
+      "change": 6,
+      "rate": 0.037213918005333996
     },
     {
       "name": "苗栗縣南庄鄉",
       "county": "苗栗縣",
       "current": 8534,
-      "previous": 8553,
-      "change": -19,
-      "rate": -0.2221442768619198
-    },
-    {
-      "name": "苗栗縣頭屋鄉",
-      "county": "苗栗縣",
-      "current": 9322,
-      "previous": 9337,
-      "change": -15,
-      "rate": -0.1606511727535611
-    },
-    {
-      "name": "苗栗縣三義鄉",
-      "county": "苗栗縣",
-      "current": 14311,
-      "previous": 14332,
-      "change": -21,
-      "rate": -0.1465252581635501
-    },
-    {
-      "name": "苗栗縣西湖鄉",
-      "county": "苗栗縣",
-      "current": 5812,
-      "previous": 5822,
-      "change": -10,
-      "rate": -0.1717622810030917
-    },
-    {
-      "name": "苗栗縣造橋鄉",
-      "county": "苗栗縣",
-      "current": 11457,
-      "previous": 11463,
-      "change": -6,
-      "rate": -0.05234231876472127
-    },
-    {
-      "name": "苗栗縣三灣鄉",
-      "county": "苗栗縣",
-      "current": 5649,
-      "previous": 5664,
-      "change": -15,
-      "rate": -0.26483050847457623
-    },
-    {
-      "name": "苗栗縣獅潭鄉",
-      "county": "苗栗縣",
-      "current": 3899,
-      "previous": 3906,
-      "change": -7,
-      "rate": -0.17921146953405018
-    },
-    {
-      "name": "苗栗縣泰安鄉",
-      "county": "苗栗縣",
-      "current": 5422,
-      "previous": 5415,
-      "change": 7,
-      "rate": 0.12927054478301017
-    },
-    {
-      "name": "彰化縣彰化市",
-      "county": "彰化縣",
-      "current": 218183,
-      "previous": 218437,
-      "change": -254,
-      "rate": -0.11628066673686234
-    },
-    {
-      "name": "彰化縣員林市",
-      "county": "彰化縣",
-      "current": 121450,
-      "previous": 121520,
-      "change": -70,
-      "rate": -0.0576036866359447
-    },
-    {
-      "name": "彰化縣鹿港鎮",
-      "county": "彰化縣",
-      "current": 81507,
-      "previous": 81543,
-      "change": -36,
-      "rate": -0.04414848607483168
-    },
-    {
-      "name": "彰化縣和美鎮",
-      "county": "彰化縣",
-      "current": 85874,
-      "previous": 85926,
-      "change": -52,
-      "rate": -0.060517189209319644
-    },
-    {
-      "name": "彰化縣北斗鎮",
-      "county": "彰化縣",
-      "current": 32868,
-      "previous": 32900,
-      "change": -32,
-      "rate": -0.0972644376899696
-    },
-    {
-      "name": "彰化縣溪湖鎮",
-      "county": "彰化縣",
-      "current": 52439,
-      "previous": 52494,
-      "change": -55,
-      "rate": -0.10477387891949556
-    },
-    {
-      "name": "彰化縣田中鎮",
-      "county": "彰化縣",
-      "current": 37946,
-      "previous": 37949,
-      "change": -3,
-      "rate": -0.007905346649450579
-    },
-    {
-      "name": "彰化縣二林鎮",
-      "county": "彰化縣",
-      "current": 45803,
-      "previous": 45869,
-      "change": -66,
-      "rate": -0.14388802895201552
-    },
-    {
-      "name": "彰化縣線西鄉",
-      "county": "彰化縣",
-      "current": 16014,
-      "previous": 16020,
-      "change": -6,
-      "rate": -0.03745318352059925
-    },
-    {
-      "name": "彰化縣伸港鄉",
-      "county": "彰化縣",
-      "current": 37897,
-      "previous": 37894,
-      "change": 3,
-      "rate": 0.007916820604845094
-    },
-    {
-      "name": "彰化縣福興鄉",
-      "county": "彰化縣",
-      "current": 43831,
-      "previous": 43881,
-      "change": -50,
-      "rate": -0.11394453180191882
-    },
-    {
-      "name": "彰化縣秀水鄉",
-      "county": "彰化縣",
-      "current": 37024,
-      "previous": 37065,
-      "change": -41,
-      "rate": -0.1106164845541616
-    },
-    {
-      "name": "彰化縣花壇鄉",
-      "county": "彰化縣",
-      "current": 43030,
-      "previous": 43029,
-      "change": 1,
-      "rate": 0.0023240140370447836
-    },
-    {
-      "name": "彰化縣芬園鄉",
-      "county": "彰化縣",
-      "current": 21096,
-      "previous": 21096,
+      "previous": 8534,
       "change": 0,
       "rate": 0
     },
     {
+      "name": "苗栗縣頭屋鄉",
+      "county": "苗栗縣",
+      "current": 9312,
+      "previous": 9322,
+      "change": -10,
+      "rate": -0.10727311735679039
+    },
+    {
+      "name": "苗栗縣三義鄉",
+      "county": "苗栗縣",
+      "current": 14294,
+      "previous": 14311,
+      "change": -17,
+      "rate": -0.1187897421563832
+    },
+    {
+      "name": "苗栗縣西湖鄉",
+      "county": "苗栗縣",
+      "current": 5810,
+      "previous": 5812,
+      "change": -2,
+      "rate": -0.034411562284927734
+    },
+    {
+      "name": "苗栗縣造橋鄉",
+      "county": "苗栗縣",
+      "current": 11462,
+      "previous": 11457,
+      "change": 5,
+      "rate": 0.04364144191324081
+    },
+    {
+      "name": "苗栗縣三灣鄉",
+      "county": "苗栗縣",
+      "current": 5650,
+      "previous": 5649,
+      "change": 1,
+      "rate": 0.01770224818551956
+    },
+    {
+      "name": "苗栗縣獅潭鄉",
+      "county": "苗栗縣",
+      "current": 3883,
+      "previous": 3899,
+      "change": -16,
+      "rate": -0.4103616311874839
+    },
+    {
+      "name": "苗栗縣泰安鄉",
+      "county": "苗栗縣",
+      "current": 5419,
+      "previous": 5422,
+      "change": -3,
+      "rate": -0.055330136481003316
+    },
+    {
+      "name": "彰化縣彰化市",
+      "county": "彰化縣",
+      "current": 218083,
+      "previous": 218183,
+      "change": -100,
+      "rate": -0.0458330850707892
+    },
+    {
+      "name": "彰化縣員林市",
+      "county": "彰化縣",
+      "current": 121401,
+      "previous": 121450,
+      "change": -49,
+      "rate": -0.040345821325648415
+    },
+    {
+      "name": "彰化縣鹿港鎮",
+      "county": "彰化縣",
+      "current": 81496,
+      "previous": 81507,
+      "change": -11,
+      "rate": -0.013495773369158479
+    },
+    {
+      "name": "彰化縣和美鎮",
+      "county": "彰化縣",
+      "current": 85833,
+      "previous": 85874,
+      "change": -41,
+      "rate": -0.04774436965787083
+    },
+    {
+      "name": "彰化縣北斗鎮",
+      "county": "彰化縣",
+      "current": 32857,
+      "previous": 32868,
+      "change": -11,
+      "rate": -0.03346720214190094
+    },
+    {
+      "name": "彰化縣溪湖鎮",
+      "county": "彰化縣",
+      "current": 52385,
+      "previous": 52439,
+      "change": -54,
+      "rate": -0.10297679208222886
+    },
+    {
+      "name": "彰化縣田中鎮",
+      "county": "彰化縣",
+      "current": 37922,
+      "previous": 37946,
+      "change": -24,
+      "rate": -0.0632477731513203
+    },
+    {
+      "name": "彰化縣二林鎮",
+      "county": "彰化縣",
+      "current": 45744,
+      "previous": 45803,
+      "change": -59,
+      "rate": -0.1288125231971705
+    },
+    {
+      "name": "彰化縣線西鄉",
+      "county": "彰化縣",
+      "current": 16005,
+      "previous": 16014,
+      "change": -9,
+      "rate": -0.05620082427875609
+    },
+    {
+      "name": "彰化縣伸港鄉",
+      "county": "彰化縣",
+      "current": 37893,
+      "previous": 37897,
+      "change": -4,
+      "rate": -0.010554925191967702
+    },
+    {
+      "name": "彰化縣福興鄉",
+      "county": "彰化縣",
+      "current": 43789,
+      "previous": 43831,
+      "change": -42,
+      "rate": -0.09582259131664803
+    },
+    {
+      "name": "彰化縣秀水鄉",
+      "county": "彰化縣",
+      "current": 36988,
+      "previous": 37024,
+      "change": -36,
+      "rate": -0.09723422644770958
+    },
+    {
+      "name": "彰化縣花壇鄉",
+      "county": "彰化縣",
+      "current": 43035,
+      "previous": 43030,
+      "change": 5,
+      "rate": 0.011619800139437602
+    },
+    {
+      "name": "彰化縣芬園鄉",
+      "county": "彰化縣",
+      "current": 21060,
+      "previous": 21096,
+      "change": -36,
+      "rate": -0.17064846416382254
+    },
+    {
       "name": "彰化縣大村鄉",
       "county": "彰化縣",
-      "current": 38390,
-      "previous": 38393,
-      "change": -3,
-      "rate": -0.007813924413304509
+      "current": 38357,
+      "previous": 38390,
+      "change": -33,
+      "rate": -0.08595988538681948
     },
     {
       "name": "彰化縣埔鹽鄉",
       "county": "彰化縣",
-      "current": 29697,
-      "previous": 29722,
-      "change": -25,
-      "rate": -0.08411277841329655
+      "current": 29687,
+      "previous": 29697,
+      "change": -10,
+      "rate": -0.03367343502710712
     },
     {
       "name": "彰化縣埔心鄉",
       "county": "彰化縣",
-      "current": 32849,
-      "previous": 32862,
-      "change": -13,
-      "rate": -0.039559369484510984
+      "current": 32830,
+      "previous": 32849,
+      "change": -19,
+      "rate": -0.057840421321805835
     },
     {
       "name": "彰化縣永靖鄉",
       "county": "彰化縣",
-      "current": 33902,
-      "previous": 33926,
-      "change": -24,
-      "rate": -0.07074220361964276
+      "current": 33870,
+      "previous": 33902,
+      "change": -32,
+      "rate": -0.09438971152144415
     },
     {
       "name": "彰化縣社頭鄉",
       "county": "彰化縣",
-      "current": 39980,
-      "previous": 39994,
-      "change": -14,
-      "rate": -0.035005250787618146
+      "current": 39928,
+      "previous": 39980,
+      "change": -52,
+      "rate": -0.13006503251625812
     },
     {
       "name": "彰化縣二水鄉",
       "county": "彰化縣",
-      "current": 13038,
-      "previous": 13047,
-      "change": -9,
-      "rate": -0.06898137502874224
+      "current": 13033,
+      "previous": 13038,
+      "change": -5,
+      "rate": -0.038349440098174564
     },
     {
       "name": "彰化縣田尾鄉",
       "county": "彰化縣",
-      "current": 24893,
-      "previous": 24920,
-      "change": -27,
-      "rate": -0.10834670947030497
+      "current": 24875,
+      "previous": 24893,
+      "change": -18,
+      "rate": -0.07230948459406258
     },
     {
       "name": "彰化縣埤頭鄉",
       "county": "彰化縣",
-      "current": 27593,
-      "previous": 27630,
-      "change": -37,
-      "rate": -0.1339124140427072
+      "current": 27537,
+      "previous": 27593,
+      "change": -56,
+      "rate": -0.20295002355669917
     },
     {
       "name": "彰化縣芳苑鄉",
       "county": "彰化縣",
-      "current": 29495,
-      "previous": 29524,
-      "change": -29,
-      "rate": -0.09822517274082103
+      "current": 29446,
+      "previous": 29495,
+      "change": -49,
+      "rate": -0.16612985251737583
     },
     {
       "name": "彰化縣大城鄉",
       "county": "彰化縣",
-      "current": 13975,
-      "previous": 13999,
-      "change": -24,
-      "rate": -0.17144081720122864
+      "current": 13948,
+      "previous": 13975,
+      "change": -27,
+      "rate": -0.19320214669051877
     },
     {
       "name": "彰化縣竹塘鄉",
       "county": "彰化縣",
-      "current": 13884,
-      "previous": 13874,
-      "change": 10,
-      "rate": 0.07207726683004181
+      "current": 13873,
+      "previous": 13884,
+      "change": -11,
+      "rate": -0.07922788821665226
     },
     {
       "name": "彰化縣溪州鄉",
       "county": "彰化縣",
-      "current": 26894,
-      "previous": 26933,
-      "change": -39,
-      "rate": -0.1448037723239149
+      "current": 26842,
+      "previous": 26894,
+      "change": -52,
+      "rate": -0.19335167695396743
     },
     {
       "name": "南投縣南投市",
       "county": "南投縣",
-      "current": 95342,
-      "previous": 95429,
-      "change": -87,
-      "rate": -0.09116725523687767
+      "current": 95264,
+      "previous": 95342,
+      "change": -78,
+      "rate": -0.08181074447777476
     },
     {
       "name": "南投縣埔里鎮",
       "county": "南投縣",
-      "current": 75552,
-      "previous": 75615,
-      "change": -63,
-      "rate": -0.0833168022217814
+      "current": 75498,
+      "previous": 75552,
+      "change": -54,
+      "rate": -0.07147395171537484
     },
     {
       "name": "南投縣草屯鎮",
       "county": "南投縣",
-      "current": 98245,
-      "previous": 98247,
-      "change": -2,
-      "rate": -0.0020356855680071654
+      "current": 98252,
+      "previous": 98245,
+      "change": 7,
+      "rate": 0.007125044531528322
     },
     {
       "name": "南投縣竹山鎮",
       "county": "南投縣",
-      "current": 49337,
-      "previous": 49392,
-      "change": -55,
-      "rate": -0.11135406543569808
+      "current": 49301,
+      "previous": 49337,
+      "change": -36,
+      "rate": -0.07296754970914324
     },
     {
       "name": "南投縣集集鎮",
       "county": "南投縣",
-      "current": 10194,
-      "previous": 10290,
-      "change": -96,
-      "rate": -0.9329446064139941
+      "current": 10097,
+      "previous": 10194,
+      "change": -97,
+      "rate": -0.9515401216401804
     },
     {
       "name": "南投縣名間鄉",
       "county": "南投縣",
-      "current": 34054,
-      "previous": 34074,
-      "change": -20,
-      "rate": -0.05869577977343429
+      "current": 34035,
+      "previous": 34054,
+      "change": -19,
+      "rate": -0.055793739355141835
     },
     {
       "name": "南投縣鹿谷鄉",
       "county": "南投縣",
-      "current": 15280,
-      "previous": 15293,
-      "change": -13,
-      "rate": -0.08500621199241483
+      "current": 15253,
+      "previous": 15280,
+      "change": -27,
+      "rate": -0.17670157068062828
     },
     {
       "name": "南投縣中寮鄉",
       "county": "南投縣",
-      "current": 12736,
-      "previous": 12750,
-      "change": -14,
-      "rate": -0.10980392156862745
+      "current": 12720,
+      "previous": 12736,
+      "change": -16,
+      "rate": -0.12562814070351758
     },
     {
       "name": "南投縣魚池鄉",
       "county": "南投縣",
-      "current": 13942,
-      "previous": 13945,
-      "change": -3,
-      "rate": -0.02151308712800287
+      "current": 13926,
+      "previous": 13942,
+      "change": -16,
+      "rate": -0.11476115334959117
     },
     {
       "name": "南投縣國姓鄉",
       "county": "南投縣",
-      "current": 15694,
-      "previous": 15724,
-      "change": -30,
-      "rate": -0.1907911472907657
+      "current": 15663,
+      "previous": 15694,
+      "change": -31,
+      "rate": -0.19752771759908244
     },
     {
       "name": "南投縣水里鄉",
       "county": "南投縣",
-      "current": 15252,
-      "previous": 15279,
-      "change": -27,
-      "rate": -0.17671313567641864
+      "current": 15232,
+      "previous": 15252,
+      "change": -20,
+      "rate": -0.13113034356150013
     },
     {
       "name": "南投縣信義鄉",
       "county": "南投縣",
-      "current": 14766,
-      "previous": 14761,
-      "change": 5,
-      "rate": 0.03387304383171871
+      "current": 14749,
+      "previous": 14766,
+      "change": -17,
+      "rate": -0.11512935121224435
     },
     {
       "name": "南投縣仁愛鄉",
       "county": "南投縣",
-      "current": 15202,
-      "previous": 15185,
-      "change": 17,
-      "rate": 0.11195258478761937
+      "current": 15194,
+      "previous": 15202,
+      "change": -8,
+      "rate": -0.05262465465070386
     },
     {
       "name": "雲林縣斗六市",
       "county": "雲林縣",
-      "current": 108958,
-      "previous": 108982,
-      "change": -24,
-      "rate": -0.02202198528197317
+      "current": 108909,
+      "previous": 108958,
+      "change": -49,
+      "rate": -0.044971456891646326
     },
     {
       "name": "雲林縣斗南鎮",
       "county": "雲林縣",
-      "current": 43105,
-      "previous": 43125,
-      "change": -20,
-      "rate": -0.0463768115942029
+      "current": 43097,
+      "previous": 43105,
+      "change": -8,
+      "rate": -0.018559331864052894
     },
     {
       "name": "雲林縣虎尾鎮",
       "county": "雲林縣",
-      "current": 71137,
-      "previous": 71163,
-      "change": -26,
-      "rate": -0.03653584025406462
+      "current": 71100,
+      "previous": 71137,
+      "change": -37,
+      "rate": -0.05201231426683723
     },
     {
       "name": "雲林縣西螺鎮",
       "county": "雲林縣",
-      "current": 43587,
-      "previous": 43626,
-      "change": -39,
-      "rate": -0.08939623160500619
+      "current": 43568,
+      "previous": 43587,
+      "change": -19,
+      "rate": -0.043590978961617
     },
     {
       "name": "雲林縣土庫鎮",
       "county": "雲林縣",
-      "current": 26984,
-      "previous": 27012,
-      "change": -28,
-      "rate": -0.10365763364430625
+      "current": 26968,
+      "previous": 26984,
+      "change": -16,
+      "rate": -0.059294396679513785
     },
     {
       "name": "雲林縣北港鎮",
       "county": "雲林縣",
-      "current": 36521,
-      "previous": 36568,
-      "change": -47,
-      "rate": -0.12852767446948152
+      "current": 36460,
+      "previous": 36521,
+      "change": -61,
+      "rate": -0.16702718983598477
     },
     {
       "name": "雲林縣古坑鄉",
       "county": "雲林縣",
-      "current": 28751,
-      "previous": 28770,
+      "current": 28732,
+      "previous": 28751,
       "change": -19,
-      "rate": -0.06604101494612444
+      "rate": -0.06608465792494174
     },
     {
       "name": "雲林縣大埤鄉",
       "county": "雲林縣",
-      "current": 17263,
-      "previous": 17288,
-      "change": -25,
-      "rate": -0.14460897732531236
+      "current": 17265,
+      "previous": 17263,
+      "change": 2,
+      "rate": 0.011585471818339802
     },
     {
       "name": "雲林縣莿桐鄉",
       "county": "雲林縣",
-      "current": 26998,
-      "previous": 27008,
-      "change": -10,
-      "rate": -0.0370260663507109
+      "current": 26982,
+      "previous": 26998,
+      "change": -16,
+      "rate": -0.05926364915919697
     },
     {
       "name": "雲林縣林內鄉",
       "county": "雲林縣",
-      "current": 16166,
-      "previous": 16230,
-      "change": -64,
-      "rate": -0.3943314849044978
+      "current": 16121,
+      "previous": 16166,
+      "change": -45,
+      "rate": -0.2783619943090437
     },
     {
       "name": "雲林縣二崙鄉",
       "county": "雲林縣",
-      "current": 23793,
-      "previous": 23828,
-      "change": -35,
-      "rate": -0.14688601645123384
+      "current": 23740,
+      "previous": 23793,
+      "change": -53,
+      "rate": -0.2227545916866305
     },
     {
       "name": "雲林縣崙背鄉",
       "county": "雲林縣",
-      "current": 21988,
-      "previous": 22014,
-      "change": -26,
-      "rate": -0.11810665939856456
+      "current": 21951,
+      "previous": 21988,
+      "change": -37,
+      "rate": -0.16827360378388212
     },
     {
       "name": "雲林縣麥寮鄉",
       "county": "雲林縣",
-      "current": 48216,
-      "previous": 48215,
-      "change": 1,
-      "rate": 0.002074043347505963
+      "current": 48197,
+      "previous": 48216,
+      "change": -19,
+      "rate": -0.03940600630496101
     },
     {
       "name": "雲林縣東勢鄉",
       "county": "雲林縣",
-      "current": 12732,
-      "previous": 12747,
-      "change": -15,
-      "rate": -0.11767474699929395
+      "current": 12725,
+      "previous": 12732,
+      "change": -7,
+      "rate": -0.05497957901350927
     },
     {
       "name": "雲林縣褒忠鄉",
       "county": "雲林縣",
-      "current": 11395,
-      "previous": 11413,
-      "change": -18,
-      "rate": -0.15771488653290108
+      "current": 11385,
+      "previous": 11395,
+      "change": -10,
+      "rate": -0.08775778850372971
     },
     {
       "name": "雲林縣臺西鄉",
       "county": "雲林縣",
-      "current": 20396,
-      "previous": 20415,
-      "change": -19,
-      "rate": -0.09306882194464855
+      "current": 20351,
+      "previous": 20396,
+      "change": -45,
+      "rate": -0.2206314963718376
     },
     {
       "name": "雲林縣元長鄉",
       "county": "雲林縣",
-      "current": 22236,
-      "previous": 22268,
-      "change": -32,
-      "rate": -0.14370396982216635
+      "current": 22182,
+      "previous": 22236,
+      "change": -54,
+      "rate": -0.24284943335132217
     },
     {
       "name": "雲林縣四湖鄉",
       "county": "雲林縣",
-      "current": 19905,
-      "previous": 19948,
-      "change": -43,
-      "rate": -0.2155604571886906
+      "current": 19883,
+      "previous": 19905,
+      "change": -22,
+      "rate": -0.11052499372017081
     },
     {
       "name": "雲林縣口湖鄉",
       "county": "雲林縣",
-      "current": 23686,
-      "previous": 23740,
-      "change": -54,
-      "rate": -0.22746419545071608
+      "current": 23651,
+      "previous": 23686,
+      "change": -35,
+      "rate": -0.1477666131892257
     },
     {
       "name": "雲林縣水林鄉",
       "county": "雲林縣",
-      "current": 21491,
-      "previous": 21521,
-      "change": -30,
-      "rate": -0.13939872682496168
+      "current": 21437,
+      "previous": 21491,
+      "change": -54,
+      "rate": -0.2512679726397096
     },
     {
       "name": "嘉義縣太保市",
       "county": "嘉義縣",
-      "current": 39655,
-      "previous": 39642,
-      "change": 13,
-      "rate": 0.032793501841481255
+      "current": 39607,
+      "previous": 39655,
+      "change": -48,
+      "rate": -0.12104400453915017
     },
     {
       "name": "嘉義縣朴子市",
       "county": "嘉義縣",
-      "current": 39816,
-      "previous": 39835,
-      "change": -19,
-      "rate": -0.047696749089996236
+      "current": 39793,
+      "previous": 39816,
+      "change": -23,
+      "rate": -0.05776572232268434
     },
     {
       "name": "嘉義縣布袋鎮",
       "county": "嘉義縣",
-      "current": 23116,
-      "previous": 23149,
-      "change": -33,
-      "rate": -0.14255475398505335
+      "current": 23061,
+      "previous": 23116,
+      "change": -55,
+      "rate": -0.23793043779200557
     },
     {
       "name": "嘉義縣大林鎮",
       "county": "嘉義縣",
-      "current": 29369,
-      "previous": 29407,
-      "change": -38,
-      "rate": -0.1292209337912742
+      "current": 29345,
+      "previous": 29369,
+      "change": -24,
+      "rate": -0.08171881916306309
     },
     {
       "name": "嘉義縣民雄鄉",
       "county": "嘉義縣",
-      "current": 69230,
-      "previous": 69325,
-      "change": -95,
-      "rate": -0.13703570140641905
+      "current": 69162,
+      "previous": 69230,
+      "change": -68,
+      "rate": -0.09822331359237324
     },
     {
       "name": "嘉義縣溪口鄉",
       "county": "嘉義縣",
-      "current": 12446,
-      "previous": 12461,
-      "change": -15,
-      "rate": -0.12037557178396598
+      "current": 12421,
+      "previous": 12446,
+      "change": -25,
+      "rate": -0.20086774867427284
     },
     {
       "name": "嘉義縣新港鄉",
       "county": "嘉義縣",
-      "current": 28733,
-      "previous": 28772,
-      "change": -39,
-      "rate": -0.13554844988182957
+      "current": 28698,
+      "previous": 28733,
+      "change": -35,
+      "rate": -0.12181115790206383
     },
     {
       "name": "嘉義縣六腳鄉",
       "county": "嘉義縣",
-      "current": 19752,
-      "previous": 19788,
-      "change": -36,
-      "rate": -0.18192844147968465
+      "current": 19743,
+      "previous": 19752,
+      "change": -9,
+      "rate": -0.04556500607533414
     },
     {
       "name": "嘉義縣東石鄉",
       "county": "嘉義縣",
-      "current": 21443,
-      "previous": 21480,
-      "change": -37,
-      "rate": -0.1722532588454376
+      "current": 21388,
+      "previous": 21443,
+      "change": -55,
+      "rate": -0.2564939607331064
     },
     {
       "name": "嘉義縣義竹鄉",
       "county": "嘉義縣",
-      "current": 15687,
-      "previous": 15705,
-      "change": -18,
-      "rate": -0.1146131805157593
+      "current": 15652,
+      "previous": 15687,
+      "change": -35,
+      "rate": -0.22311468094600626
     },
     {
       "name": "嘉義縣鹿草鄉",
       "county": "嘉義縣",
-      "current": 13280,
-      "previous": 13297,
-      "change": -17,
-      "rate": -0.12784838685417765
+      "current": 13258,
+      "previous": 13280,
+      "change": -22,
+      "rate": -0.16566265060240964
     },
     {
       "name": "嘉義縣水上鄉",
       "county": "嘉義縣",
-      "current": 46391,
-      "previous": 46463,
-      "change": -72,
-      "rate": -0.15496201278436605
+      "current": 46332,
+      "previous": 46391,
+      "change": -59,
+      "rate": -0.12717984091741932
     },
     {
       "name": "嘉義縣中埔鄉",
       "county": "嘉義縣",
-      "current": 40991,
-      "previous": 41072,
-      "change": -81,
-      "rate": -0.19721464744838335
+      "current": 40908,
+      "previous": 40991,
+      "change": -83,
+      "rate": -0.2024834719816545
     },
     {
       "name": "嘉義縣竹崎鄉",
       "county": "嘉義縣",
-      "current": 31734,
-      "previous": 31775,
-      "change": -41,
-      "rate": -0.12903225806451613
+      "current": 31698,
+      "previous": 31734,
+      "change": -36,
+      "rate": -0.11344299489506524
     },
     {
       "name": "嘉義縣梅山鄉",
       "county": "嘉義縣",
-      "current": 17017,
-      "previous": 17039,
-      "change": -22,
-      "rate": -0.12911555842479017
+      "current": 16994,
+      "previous": 17017,
+      "change": -23,
+      "rate": -0.13515895868837044
     },
     {
       "name": "嘉義縣番路鄉",
       "county": "嘉義縣",
-      "current": 10481,
-      "previous": 10498,
-      "change": -17,
-      "rate": -0.16193560678224422
+      "current": 10460,
+      "previous": 10481,
+      "change": -21,
+      "rate": -0.20036256082434883
     },
     {
       "name": "嘉義縣大埔鄉",
       "county": "嘉義縣",
-      "current": 4125,
-      "previous": 4128,
-      "change": -3,
-      "rate": -0.07267441860465117
+      "current": 4110,
+      "previous": 4125,
+      "change": -15,
+      "rate": -0.36363636363636365
     },
     {
       "name": "嘉義縣阿里山鄉",
       "county": "嘉義縣",
       "current": 5136,
-      "previous": 5138,
-      "change": -2,
-      "rate": -0.038925652004671074
+      "previous": 5136,
+      "change": 0,
+      "rate": 0
     },
     {
       "name": "屏東縣屏東市",
       "county": "屏東縣",
-      "current": 189937,
-      "previous": 190101,
-      "change": -164,
-      "rate": -0.0862699301950016
+      "current": 189823,
+      "previous": 189937,
+      "change": -114,
+      "rate": -0.060019901335706054
     },
     {
       "name": "屏東縣潮州鎮",
       "county": "屏東縣",
-      "current": 53416,
-      "previous": 53483,
-      "change": -67,
-      "rate": -0.1252734513770731
+      "current": 53372,
+      "previous": 53416,
+      "change": -44,
+      "rate": -0.08237232289950577
     },
     {
       "name": "屏東縣東港鎮",
       "county": "屏東縣",
-      "current": 45485,
-      "previous": 45532,
-      "change": -47,
-      "rate": -0.10322410612316611
+      "current": 45470,
+      "previous": 45485,
+      "change": -15,
+      "rate": -0.03297790480378147
     },
     {
       "name": "屏東縣恆春鎮",
       "county": "屏東縣",
-      "current": 28322,
-      "previous": 28364,
-      "change": -42,
-      "rate": -0.14807502467917077
+      "current": 28284,
+      "previous": 28322,
+      "change": -38,
+      "rate": -0.13417131558505754
     },
     {
       "name": "屏東縣萬丹鄉",
       "county": "屏東縣",
-      "current": 48516,
-      "previous": 48554,
-      "change": -38,
-      "rate": -0.0782633768587552
+      "current": 48495,
+      "previous": 48516,
+      "change": -21,
+      "rate": -0.04328468958694039
     },
     {
       "name": "屏東縣長治鄉",
       "county": "屏東縣",
-      "current": 29027,
-      "previous": 29059,
-      "change": -32,
-      "rate": -0.11012078874014936
+      "current": 29019,
+      "previous": 29027,
+      "change": -8,
+      "rate": -0.027560547076859475
     },
     {
       "name": "屏東縣麟洛鄉",
       "county": "屏東縣",
-      "current": 10462,
-      "previous": 10464,
-      "change": -2,
-      "rate": -0.0191131498470948
+      "current": 10449,
+      "previous": 10462,
+      "change": -13,
+      "rate": -0.12425922385777097
     },
     {
       "name": "屏東縣九如鄉",
       "county": "屏東縣",
-      "current": 21300,
-      "previous": 21318,
-      "change": -18,
-      "rate": -0.08443568815085843
+      "current": 21280,
+      "previous": 21300,
+      "change": -20,
+      "rate": -0.09389671361502347
     },
     {
       "name": "屏東縣里港鄉",
       "county": "屏東縣",
-      "current": 24678,
-      "previous": 24705,
-      "change": -27,
-      "rate": -0.1092896174863388
+      "current": 24649,
+      "previous": 24678,
+      "change": -29,
+      "rate": -0.11751357484399061
     },
     {
       "name": "屏東縣鹽埔鄉",
       "county": "屏東縣",
-      "current": 22861,
-      "previous": 22890,
-      "change": -29,
-      "rate": -0.12669287898645695
+      "current": 22840,
+      "previous": 22861,
+      "change": -21,
+      "rate": -0.09185949870959276
     },
     {
       "name": "屏東縣高樹鄉",
       "county": "屏東縣",
-      "current": 21557,
-      "previous": 21586,
-      "change": -29,
-      "rate": -0.13434633558788103
+      "current": 21529,
+      "previous": 21557,
+      "change": -28,
+      "rate": -0.12988820336781556
     },
     {
       "name": "屏東縣萬巒鄉",
       "county": "屏東縣",
-      "current": 18402,
-      "previous": 18430,
-      "change": -28,
-      "rate": -0.1519262072707542
+      "current": 18392,
+      "previous": 18402,
+      "change": -10,
+      "rate": -0.054341919356591675
     },
     {
       "name": "屏東縣內埔鄉",
       "county": "屏東縣",
-      "current": 52495,
-      "previous": 52514,
-      "change": -19,
-      "rate": -0.036180827969684276
+      "current": 52505,
+      "previous": 52495,
+      "change": 10,
+      "rate": 0.01904943327935994
     },
     {
       "name": "屏東縣竹田鄉",
       "county": "屏東縣",
-      "current": 15296,
-      "previous": 15308,
-      "change": -12,
-      "rate": -0.07839038411288216
+      "current": 15291,
+      "previous": 15296,
+      "change": -5,
+      "rate": -0.03268828451882845
     },
     {
       "name": "屏東縣新埤鄉",
       "county": "屏東縣",
-      "current": 8914,
-      "previous": 8930,
-      "change": -16,
-      "rate": -0.17917133258678614
+      "current": 8907,
+      "previous": 8914,
+      "change": -7,
+      "rate": -0.07852815795378057
     },
     {
       "name": "屏東縣枋寮鄉",
       "county": "屏東縣",
-      "current": 22039,
-      "previous": 22059,
-      "change": -20,
-      "rate": -0.09066594133913596
+      "current": 22010,
+      "previous": 22039,
+      "change": -29,
+      "rate": -0.1315849176459912
     },
     {
       "name": "屏東縣新園鄉",
       "county": "屏東縣",
-      "current": 31362,
-      "previous": 31423,
-      "change": -61,
-      "rate": -0.19412532221621107
+      "current": 31336,
+      "previous": 31362,
+      "change": -26,
+      "rate": -0.08290287609208596
     },
     {
       "name": "屏東縣崁頂鄉",
       "county": "屏東縣",
-      "current": 14290,
-      "previous": 14294,
-      "change": -4,
-      "rate": -0.02798376941374003
+      "current": 14272,
+      "previous": 14290,
+      "change": -18,
+      "rate": -0.12596221133659902
     },
     {
       "name": "屏東縣林邊鄉",
       "county": "屏東縣",
-      "current": 15619,
-      "previous": 15648,
-      "change": -29,
-      "rate": -0.18532719836400818
+      "current": 15601,
+      "previous": 15619,
+      "change": -18,
+      "rate": -0.1152442537934567
     },
     {
       "name": "屏東縣南州鄉",
       "county": "屏東縣",
-      "current": 9548,
-      "previous": 9557,
-      "change": -9,
-      "rate": -0.09417181123783615
+      "current": 9547,
+      "previous": 9548,
+      "change": -1,
+      "rate": -0.010473397570171763
     },
     {
       "name": "屏東縣佳冬鄉",
       "county": "屏東縣",
-      "current": 17060,
-      "previous": 17083,
-      "change": -23,
-      "rate": -0.1346367734004566
+      "current": 17038,
+      "previous": 17060,
+      "change": -22,
+      "rate": -0.12895662368112545
     },
     {
       "name": "屏東縣琉球鄉",
       "county": "屏東縣",
-      "current": 12094,
-      "previous": 12113,
-      "change": -19,
-      "rate": -0.15685627012300835
+      "current": 12070,
+      "previous": 12094,
+      "change": -24,
+      "rate": -0.1984455101703324
     },
     {
       "name": "屏東縣車城鄉",
       "county": "屏東縣",
-      "current": 7549,
-      "previous": 7562,
-      "change": -13,
-      "rate": -0.17191219254165563
+      "current": 7553,
+      "previous": 7549,
+      "change": 4,
+      "rate": 0.05298715061597563
     },
     {
       "name": "屏東縣滿州鄉",
       "county": "屏東縣",
-      "current": 6930,
-      "previous": 6941,
-      "change": -11,
-      "rate": -0.15847860538827258
+      "current": 6917,
+      "previous": 6930,
+      "change": -13,
+      "rate": -0.18759018759018758
     },
     {
       "name": "屏東縣枋山鄉",
       "county": "屏東縣",
       "current": 4922,
-      "previous": 4929,
-      "change": -7,
-      "rate": -0.14201663623453034
+      "previous": 4922,
+      "change": 0,
+      "rate": 0
     },
     {
       "name": "屏東縣三地門鄉",
       "county": "屏東縣",
-      "current": 7654,
-      "previous": 7657,
-      "change": -3,
-      "rate": -0.039179835444691134
+      "current": 7643,
+      "previous": 7654,
+      "change": -11,
+      "rate": -0.14371570420695062
     },
     {
       "name": "屏東縣霧臺鄉",
       "county": "屏東縣",
-      "current": 3163,
-      "previous": 3167,
-      "change": -4,
-      "rate": -0.12630249447426586
+      "current": 3164,
+      "previous": 3163,
+      "change": 1,
+      "rate": 0.03161555485298767
     },
     {
       "name": "屏東縣瑪家鄉",
       "county": "屏東縣",
-      "current": 6667,
-      "previous": 6672,
-      "change": -5,
-      "rate": -0.0749400479616307
+      "current": 6666,
+      "previous": 6667,
+      "change": -1,
+      "rate": -0.014999250037498125
     },
     {
       "name": "屏東縣泰武鄉",
       "county": "屏東縣",
       "current": 5198,
-      "previous": 5204,
-      "change": -6,
-      "rate": -0.11529592621060722
-    },
-    {
-      "name": "屏東縣來義鄉",
-      "county": "屏東縣",
-      "current": 7280,
-      "previous": 7282,
-      "change": -2,
-      "rate": -0.027464982147761604
-    },
-    {
-      "name": "屏東縣春日鄉",
-      "county": "屏東縣",
-      "current": 4872,
-      "previous": 4874,
-      "change": -2,
-      "rate": -0.04103405826836274
-    },
-    {
-      "name": "屏東縣獅子鄉",
-      "county": "屏東縣",
-      "current": 4827,
-      "previous": 4827,
+      "previous": 5198,
       "change": 0,
       "rate": 0
     },
     {
+      "name": "屏東縣來義鄉",
+      "county": "屏東縣",
+      "current": 7274,
+      "previous": 7280,
+      "change": -6,
+      "rate": -0.08241758241758242
+    },
+    {
+      "name": "屏東縣春日鄉",
+      "county": "屏東縣",
+      "current": 4871,
+      "previous": 4872,
+      "change": -1,
+      "rate": -0.020525451559934318
+    },
+    {
+      "name": "屏東縣獅子鄉",
+      "county": "屏東縣",
+      "current": 4820,
+      "previous": 4827,
+      "change": -7,
+      "rate": -0.145017609281127
+    },
+    {
       "name": "屏東縣牡丹鄉",
       "county": "屏東縣",
-      "current": 4723,
-      "previous": 4722,
-      "change": 1,
-      "rate": 0.021177467174925878
+      "current": 4709,
+      "previous": 4723,
+      "change": -14,
+      "rate": -0.29642176582680496
     },
     {
       "name": "臺東縣臺東市",
       "county": "臺東縣",
-      "current": 102030,
-      "previous": 102065,
-      "change": -35,
-      "rate": -0.034291872826140206
+      "current": 102013,
+      "previous": 102030,
+      "change": -17,
+      "rate": -0.016661766147211605
     },
     {
       "name": "臺東縣成功鎮",
       "county": "臺東縣",
-      "current": 12604,
-      "previous": 12617,
-      "change": -13,
-      "rate": -0.10303558690655465
+      "current": 12585,
+      "previous": 12604,
+      "change": -19,
+      "rate": -0.15074579498571883
     },
     {
       "name": "臺東縣關山鎮",
       "county": "臺東縣",
-      "current": 7674,
-      "previous": 7689,
-      "change": -15,
-      "rate": -0.19508388607101051
+      "current": 7662,
+      "previous": 7674,
+      "change": -12,
+      "rate": -0.1563721657544957
     },
     {
       "name": "臺東縣卑南鄉",
       "county": "臺東縣",
-      "current": 16178,
-      "previous": 16188,
-      "change": -10,
-      "rate": -0.0617741536940944
+      "current": 16154,
+      "previous": 16178,
+      "change": -24,
+      "rate": -0.14834961058227222
     },
     {
       "name": "臺東縣大武鄉",
       "county": "臺東縣",
-      "current": 5287,
-      "previous": 5299,
-      "change": -12,
-      "rate": -0.22645782223060956
+      "current": 5280,
+      "previous": 5287,
+      "change": -7,
+      "rate": -0.13240022697181766
     },
     {
       "name": "臺東縣太麻里鄉",
       "county": "臺東縣",
-      "current": 10433,
-      "previous": 10437,
-      "change": -4,
-      "rate": -0.03832518923062182
+      "current": 10443,
+      "previous": 10433,
+      "change": 10,
+      "rate": 0.09584970765839164
     },
     {
       "name": "臺東縣東河鄉",
       "county": "臺東縣",
-      "current": 7747,
-      "previous": 7746,
-      "change": 1,
-      "rate": 0.012909888974954814
+      "current": 7728,
+      "previous": 7747,
+      "change": -19,
+      "rate": -0.24525622821737447
     },
     {
       "name": "臺東縣長濱鄉",
       "county": "臺東縣",
-      "current": 6366,
-      "previous": 6388,
-      "change": -22,
-      "rate": -0.34439574201628054
+      "current": 6347,
+      "previous": 6366,
+      "change": -19,
+      "rate": -0.2984605717876217
     },
     {
       "name": "臺東縣鹿野鄉",
       "county": "臺東縣",
-      "current": 6960,
-      "previous": 6975,
-      "change": -15,
-      "rate": -0.21505376344086022
+      "current": 6946,
+      "previous": 6960,
+      "change": -14,
+      "rate": -0.20114942528735633
     },
     {
       "name": "臺東縣池上鄉",
       "county": "臺東縣",
-      "current": 7416,
-      "previous": 7428,
-      "change": -12,
-      "rate": -0.16155088852988692
+      "current": 7409,
+      "previous": 7416,
+      "change": -7,
+      "rate": -0.09439050701186624
     },
     {
       "name": "臺東縣綠島鄉",
       "county": "臺東縣",
-      "current": 4317,
-      "previous": 4320,
-      "change": -3,
-      "rate": -0.06944444444444445
+      "current": 4315,
+      "previous": 4317,
+      "change": -2,
+      "rate": -0.0463284688441047
     },
     {
       "name": "臺東縣延平鄉",
       "county": "臺東縣",
-      "current": 3622,
-      "previous": 3617,
-      "change": 5,
-      "rate": 0.13823610727121927
+      "current": 3619,
+      "previous": 3622,
+      "change": -3,
+      "rate": -0.08282716731087797
     },
     {
       "name": "臺東縣海端鄉",
       "county": "臺東縣",
-      "current": 4301,
-      "previous": 4305,
-      "change": -4,
-      "rate": -0.09291521486643438
+      "current": 4306,
+      "previous": 4301,
+      "change": 5,
+      "rate": 0.1162520344106022
     },
     {
       "name": "臺東縣達仁鄉",
       "county": "臺東縣",
-      "current": 3507,
-      "previous": 3516,
-      "change": -9,
-      "rate": -0.25597269624573377
+      "current": 3506,
+      "previous": 3507,
+      "change": -1,
+      "rate": -0.028514399771884805
     },
     {
       "name": "臺東縣金峰鄉",
       "county": "臺東縣",
-      "current": 3690,
-      "previous": 3684,
-      "change": 6,
-      "rate": 0.16286644951140067
+      "current": 3694,
+      "previous": 3690,
+      "change": 4,
+      "rate": 0.10840108401084012
     },
     {
       "name": "臺東縣蘭嶼鄉",
       "county": "臺東縣",
-      "current": 5189,
-      "previous": 5180,
-      "change": 9,
-      "rate": 0.17374517374517373
+      "current": 5204,
+      "previous": 5189,
+      "change": 15,
+      "rate": 0.28907303912121796
     },
     {
       "name": "花蓮縣花蓮市",
       "county": "花蓮縣",
-      "current": 95497,
-      "previous": 95493,
-      "change": 4,
-      "rate": 0.004188788707025646
+      "current": 95543,
+      "previous": 95497,
+      "change": 46,
+      "rate": 0.04816905243096642
     },
     {
       "name": "花蓮縣鳳林鎮",
       "county": "花蓮縣",
-      "current": 10031,
-      "previous": 10050,
-      "change": -19,
-      "rate": -0.1890547263681592
+      "current": 10037,
+      "previous": 10031,
+      "change": 6,
+      "rate": 0.05981457481806401
     },
     {
       "name": "花蓮縣玉里鎮",
       "county": "花蓮縣",
-      "current": 20905,
-      "previous": 20919,
-      "change": -14,
-      "rate": -0.06692480520101343
+      "current": 20903,
+      "previous": 20905,
+      "change": -2,
+      "rate": -0.009567089213106911
     },
     {
       "name": "花蓮縣新城鄉",
       "county": "花蓮縣",
-      "current": 20333,
-      "previous": 20374,
-      "change": -41,
-      "rate": -0.20123687052125255
+      "current": 20322,
+      "previous": 20333,
+      "change": -11,
+      "rate": -0.05409924752864801
     },
     {
       "name": "花蓮縣吉安鄉",
       "county": "花蓮縣",
-      "current": 82678,
-      "previous": 82695,
-      "change": -17,
-      "rate": -0.020557470221899753
+      "current": 82668,
+      "previous": 82678,
+      "change": -10,
+      "rate": -0.012095115992162364
     },
     {
       "name": "花蓮縣壽豐鄉",
       "county": "花蓮縣",
-      "current": 16537,
-      "previous": 16541,
-      "change": -4,
-      "rate": -0.024182334804425366
+      "current": 16536,
+      "previous": 16537,
+      "change": -1,
+      "rate": -0.006047046018020197
     },
     {
       "name": "花蓮縣光復鄉",
       "county": "花蓮縣",
-      "current": 11545,
-      "previous": 11554,
-      "change": -9,
-      "rate": -0.07789510126363164
+      "current": 11550,
+      "previous": 11545,
+      "change": 5,
+      "rate": 0.043308791684711995
     },
     {
       "name": "花蓮縣豐濱鄉",
       "county": "花蓮縣",
-      "current": 4047,
-      "previous": 4058,
-      "change": -11,
-      "rate": -0.2710694923607689
+      "current": 4035,
+      "previous": 4047,
+      "change": -12,
+      "rate": -0.2965159377316531
     },
     {
       "name": "花蓮縣瑞穗鄉",
       "county": "花蓮縣",
-      "current": 10308,
-      "previous": 10332,
-      "change": -24,
-      "rate": -0.23228803716608595
+      "current": 10307,
+      "previous": 10308,
+      "change": -1,
+      "rate": -0.009701202949165696
     },
     {
       "name": "花蓮縣富里鄉",
       "county": "花蓮縣",
-      "current": 9327,
-      "previous": 9344,
-      "change": -17,
-      "rate": -0.1819349315068493
+      "current": 9318,
+      "previous": 9327,
+      "change": -9,
+      "rate": -0.0964940495336121
     },
     {
       "name": "花蓮縣秀林鄉",
       "county": "花蓮縣",
-      "current": 17329,
-      "previous": 17299,
-      "change": 30,
-      "rate": 0.17342042892652754
+      "current": 17334,
+      "previous": 17329,
+      "change": 5,
+      "rate": 0.028853367187950837
     },
     {
       "name": "花蓮縣萬榮鄉",
       "county": "花蓮縣",
-      "current": 6099,
-      "previous": 6088,
-      "change": 11,
-      "rate": 0.18068331143232588
+      "current": 6106,
+      "previous": 6099,
+      "change": 7,
+      "rate": 0.1147729135923922
     },
     {
       "name": "花蓮縣卓溪鄉",
       "county": "花蓮縣",
-      "current": 5807,
-      "previous": 5803,
-      "change": 4,
-      "rate": 0.06892986386351886
+      "current": 5800,
+      "previous": 5807,
+      "change": -7,
+      "rate": -0.12054417082831066
     },
     {
       "name": "澎湖縣馬公市",
       "county": "澎湖縣",
-      "current": 62784,
-      "previous": 62811,
-      "change": -27,
-      "rate": -0.04298610116062473
+      "current": 62742,
+      "previous": 62784,
+      "change": -42,
+      "rate": -0.0668960244648318
     },
     {
       "name": "澎湖縣湖西鄉",
       "county": "澎湖縣",
-      "current": 16263,
-      "previous": 16271,
-      "change": -8,
-      "rate": -0.04916723004117755
+      "current": 16260,
+      "previous": 16263,
+      "change": -3,
+      "rate": -0.018446781036709093
     },
     {
       "name": "澎湖縣白沙鄉",
       "county": "澎湖縣",
-      "current": 10150,
-      "previous": 10154,
-      "change": -4,
-      "rate": -0.039393342525113256
+      "current": 10155,
+      "previous": 10150,
+      "change": 5,
+      "rate": 0.04926108374384236
     },
     {
       "name": "澎湖縣西嶼鄉",
       "county": "澎湖縣",
-      "current": 8092,
-      "previous": 8101,
-      "change": -9,
-      "rate": -0.111097395383286
+      "current": 8107,
+      "previous": 8092,
+      "change": 15,
+      "rate": 0.18536826495304004
     },
     {
       "name": "澎湖縣望安鄉",
       "county": "澎湖縣",
-      "current": 5395,
-      "previous": 5387,
-      "change": 8,
-      "rate": 0.1485056617783553
+      "current": 5401,
+      "previous": 5395,
+      "change": 6,
+      "rate": 0.11121408711770157
     },
     {
       "name": "澎湖縣七美鄉",
       "county": "澎湖縣",
-      "current": 4017,
-      "previous": 4001,
-      "change": 16,
-      "rate": 0.3999000249937516
+      "current": 4027,
+      "previous": 4017,
+      "change": 10,
+      "rate": 0.24894199651481203
     },
     {
       "name": "基隆市中正區",
       "county": "基隆市",
-      "current": 51212,
-      "previous": 51287,
-      "change": -75,
-      "rate": -0.14623588823678516
+      "current": 51171,
+      "previous": 51212,
+      "change": -41,
+      "rate": -0.08005936108724518
     },
     {
       "name": "基隆市七堵區",
       "county": "基隆市",
-      "current": 51894,
-      "previous": 51948,
-      "change": -54,
-      "rate": -0.10395010395010396
+      "current": 51837,
+      "previous": 51894,
+      "change": -57,
+      "rate": -0.10983928777893398
     },
     {
       "name": "基隆市暖暖區",
       "county": "基隆市",
-      "current": 38229,
-      "previous": 38284,
-      "change": -55,
-      "rate": -0.14366314909622818
+      "current": 38203,
+      "previous": 38229,
+      "change": -26,
+      "rate": -0.06801119568913651
     },
     {
       "name": "基隆市仁愛區",
       "county": "基隆市",
-      "current": 39134,
-      "previous": 39190,
-      "change": -56,
-      "rate": -0.14289359530492474
+      "current": 39102,
+      "previous": 39134,
+      "change": -32,
+      "rate": -0.08177032759237492
     },
     {
       "name": "基隆市中山區",
       "county": "基隆市",
-      "current": 45192,
-      "previous": 45214,
+      "current": 45170,
+      "previous": 45192,
       "change": -22,
-      "rate": -0.048657495466006104
+      "rate": -0.04868118251017879
     },
     {
       "name": "基隆市安樂區",
       "county": "基隆市",
-      "current": 79424,
-      "previous": 79439,
-      "change": -15,
-      "rate": -0.01888241292060575
+      "current": 79399,
+      "previous": 79424,
+      "change": -25,
+      "rate": -0.03147663174858985
     },
     {
       "name": "基隆市信義區",
       "county": "基隆市",
-      "current": 52186,
-      "previous": 52213,
-      "change": -27,
-      "rate": -0.05171125964798038
+      "current": 52172,
+      "previous": 52186,
+      "change": -14,
+      "rate": -0.026827118384240983
     },
     {
       "name": "新竹市東區",
       "county": "新竹市",
-      "current": 221754,
-      "previous": 221682,
-      "change": 72,
-      "rate": 0.032478956342869514
+      "current": 221746,
+      "previous": 221754,
+      "change": -8,
+      "rate": -0.0036076012157616097
     },
     {
       "name": "新竹市北區",
       "county": "新竹市",
-      "current": 154372,
-      "previous": 154244,
-      "change": 128,
-      "rate": 0.08298539975623039
+      "current": 154435,
+      "previous": 154372,
+      "change": 63,
+      "rate": 0.04081050967792087
     },
     {
       "name": "新竹市香山區",
       "county": "新竹市",
-      "current": 79912,
-      "previous": 79805,
-      "change": 107,
-      "rate": 0.13407681222981016
+      "current": 79945,
+      "previous": 79912,
+      "change": 33,
+      "rate": 0.04129542496746421
     },
     {
       "name": "嘉義市東區",
       "county": "嘉義市",
       "current": 116413,
-      "previous": 116430,
-      "change": -17,
-      "rate": -0.014601047839903803
+      "previous": 116413,
+      "change": 0,
+      "rate": 0
     },
     {
       "name": "嘉義市西區",
       "county": "嘉義市",
-      "current": 145064,
-      "previous": 144999,
-      "change": 65,
-      "rate": 0.044827895364795624
+      "current": 145092,
+      "previous": 145064,
+      "change": 28,
+      "rate": 0.01930182540120223
     },
     {
       "name": "金門縣金城鎮",
       "county": "金門縣",
-      "current": 40165,
-      "previous": 40234,
-      "change": -69,
-      "rate": -0.17149674404732315
+      "current": 40129,
+      "previous": 40165,
+      "change": -36,
+      "rate": -0.08963027511515
     },
     {
       "name": "金門縣金湖鎮",
       "county": "金門縣",
-      "current": 30114,
-      "previous": 30166,
-      "change": -52,
-      "rate": -0.17237950009944972
+      "current": 30106,
+      "previous": 30114,
+      "change": -8,
+      "rate": -0.026565716942285978
     },
     {
       "name": "金門縣金沙鎮",
       "county": "金門縣",
-      "current": 19511,
-      "previous": 19556,
+      "current": 19466,
+      "previous": 19511,
       "change": -45,
-      "rate": -0.23010840662712212
+      "rate": -0.2306391266465071
     },
     {
       "name": "金門縣金寧鄉",
       "county": "金門縣",
-      "current": 35095,
-      "previous": 35137,
-      "change": -42,
-      "rate": -0.1195321171414748
+      "current": 35081,
+      "previous": 35095,
+      "change": -14,
+      "rate": -0.03989172246758798
     },
     {
       "name": "金門縣烈嶼鄉",
       "county": "金門縣",
-      "current": 11777,
-      "previous": 11801,
-      "change": -24,
-      "rate": -0.20337259554275064
+      "current": 11763,
+      "previous": 11777,
+      "change": -14,
+      "rate": -0.118875774815318
     },
     {
       "name": "金門縣烏坵鄉",
       "county": "金門縣",
       "current": 593,
-      "previous": 596,
-      "change": -3,
-      "rate": -0.5033557046979865
+      "previous": 593,
+      "change": 0,
+      "rate": 0
     },
     {
       "name": "連江縣南竿鄉",
       "county": "連江縣",
-      "current": 7629,
-      "previous": 7641,
-      "change": -12,
-      "rate": -0.15704750687082844
+      "current": 7630,
+      "previous": 7629,
+      "change": 1,
+      "rate": 0.013107877834578582
     },
     {
       "name": "連江縣北竿鄉",
       "county": "連江縣",
-      "current": 2894,
-      "previous": 2899,
-      "change": -5,
-      "rate": -0.17247326664367024
+      "current": 2890,
+      "previous": 2894,
+      "change": -4,
+      "rate": -0.138217000691085
     },
     {
       "name": "連江縣莒光鄉",
       "county": "連江縣",
-      "current": 1586,
-      "previous": 1589,
-      "change": -3,
-      "rate": -0.18879798615481436
+      "current": 1584,
+      "previous": 1586,
+      "change": -2,
+      "rate": -0.12610340479192939
     },
     {
       "name": "連江縣東引鄉",
       "county": "連江縣",
-      "current": 1530,
-      "previous": 1531,
-      "change": -1,
-      "rate": -0.06531678641410843
+      "current": 1523,
+      "previous": 1530,
+      "change": -7,
+      "rate": -0.4575163398692811
     }
   ],
   "rankingCoverage": 368,
-  "syncedAt": 1796604266025
+  "syncedAt": 1796710687835
 }
