@@ -3,7 +3,7 @@
   "latestRocMonth": "11511",
   "previousMonth": "2026-10",
   "generatedAt": "2026-12-10T07:58:28.009Z",
-  "stale": false,
+  "stale": true,
   "totals": {
     "population": 23197511,
     "male": 11398875,
@@ -6155,5 +6155,6 @@
     }
   ],
   "rankingCoverage": 368,
-  "syncedAt": 1796889508009
+  "syncedAt": 1796889508009,
+  "syncWarning": "今日自動同步未完成，繼續顯示上次成功資料。找不到最新出生死亡資料"
 }
