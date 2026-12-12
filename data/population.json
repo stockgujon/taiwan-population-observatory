@@ -2,15 +2,15 @@
   "latestMonth": "2026-11",
   "latestRocMonth": "11511",
   "previousMonth": "2026-10",
-  "generatedAt": "2026-12-10T07:58:28.009Z",
-  "stale": true,
+  "generatedAt": "2026-12-12T09:58:14.558Z",
+  "stale": false,
   "totals": {
     "population": 23197511,
     "male": 11398875,
     "female": 11798636,
-    "birth": 8035,
-    "death": 17393,
-    "naturalChange": -9358,
+    "birth": 7923,
+    "death": 16676,
+    "naturalChange": -8753,
     "monthlyChange": -6489
   },
   "trend": [
@@ -2771,6 +2771,13 @@
       "month": 10,
       "birth": 8035,
       "death": 17393
+    },
+    {
+      "period": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "birth": 7923,
+      "death": 16676
     }
   ],
   "pyramid": [
@@ -6155,6 +6162,5 @@
     }
   ],
   "rankingCoverage": 368,
-  "syncedAt": 1796889508009,
-  "syncWarning": "今日自動同步未完成，繼續顯示上次成功資料。找不到最新出生死亡資料"
+  "syncedAt": 1797069494558
 }
