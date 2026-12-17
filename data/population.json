@@ -2,7 +2,7 @@
   "latestMonth": "2026-11",
   "latestRocMonth": "11511",
   "previousMonth": "2026-10",
-  "generatedAt": "2026-12-15T14:29:25.126Z",
+  "generatedAt": "2026-12-17T00:39:58.994Z",
   "stale": false,
   "totals": {
     "population": 23197511,
@@ -6162,5 +6162,5 @@
     }
   ],
   "rankingCoverage": 368,
-  "syncedAt": 1797344965126
+  "syncedAt": 1797467998994
 }
